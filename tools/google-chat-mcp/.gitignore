@@ -1,0 +1,6 @@
+node_modules/
+# 鍵・トークンはリポジトリに入れない（置き場所は ~/.config/google-chat-mcp/）
+client_secret*.json
+token*.json
+*.pem
+.env

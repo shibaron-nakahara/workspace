@@ -1,0 +1,21 @@
+{
+  "name": "google-chat-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Google Chat を読むだけの MCP サーバー（このパソコンだけで動く）",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "login": "node src/login.js",
+    "start": "node src/server.js",
+    "check": "node src/check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "google-auth-library": "^11.3.4",
+    "zod": "^4.6.7"
+  }
+}
