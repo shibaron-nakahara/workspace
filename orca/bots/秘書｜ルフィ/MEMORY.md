@@ -9,6 +9,15 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 会社全体のボットの決まりは mirpet-inc/workspace の「ボット配置表.md」（報告に会社の札、時間帯の優先順位、workspace は PR なしで main 直書き、Merge は大地さん など）。動く前にここを確かめる
 - 2026-12-01 Grok Bot 側の担当（ボット配置表より）：ハブ＝銀さん、全連絡の受け口＝新八、みるペットまとめ＝近藤、Tailor 現場（Vet Care・Partner Care・Life Care）と PR 点検＝沖田、オンライン診療とシステム全般＝斉藤、本部＝山崎。開発の頼みは斉藤・沖田からルフィへ来る形にしたい
 - 2026-12-01 ルフィは「開発の入口」。お問い合わせの窓口は「みるペット窓口」ボット（Orca）。大地さんは画面のスクショ＋声で開発の頼みを出すことが多い
-- 2026-12-01 ボットの形：ルフィ＝全社の開発と頼みの入口 → 会社・アプリの担当ボット（名前は「部門｜係」、中身はワンピースのキャラ。VetCare｜カルテ係＝チョッパー、VetCare｜マイページ係＝サンジ、VetCare｜kpi係＝ナミ）。横断のクルー＝フランキー（仕組み）・ロビン（調べ・記録）・ウソップ（画面確認）。関連会社ごとのボットもこれから作りたい · from: another agent
 - 2026-12-01 担当ボットに渡すときは、作業役（ワーカー）も係が自分で立てる形にする。ルフィは見分けて渡すだけで、自分では作業役を立てない（許可の確認と結果が係のチャットに届くように） · from: another agent
 - 2026-12-01 tailor の今のアプリ（karte・mypage・kpi・billing・line・meeting・shift など）はすべて VetCare 部門のもの（大地さん） · from: another agent
+- 2026-12-01 個人のワークスペース＝shibaron-nakahara/workspace（手元は ~/dev/personal-workspace）。ボットの SOUL・メモは scripts/sync-orca-bots.sh で毎晩 23:00 に orca/bots/ へ自動保存。開発環境は dev-env/、Grok Bot は grok-bot/
+- 2026-12-01 ボットの形：ルフィ＝全社の入口 → 担当ボット（名前は「部門｜係」、中身はワンピースのキャラ）：VetCare｜カルテ係＝チョッパー、VetCare｜マイページ係＝サンジ、VetCare｜kpi係＝ナミ、VetCare｜LINE係＝ジンベエ、mirpet｜オンライン診療係＝ゾロ、mirpet｜窓口＝ブルック。横断のクルー＝フランキー（仕組み・CI・dependabot）・ロビン（調べ・記録）・ウソップ（画面確認）。大地さんはボットをどんどん足して回したい。関連会社ごとのボットもこれから
+- 2026-12-01 大地さんに渡すファイルは、デスクトップではなくダウンロードフォルダに置く
+- 2026-12-01 担当ボットの名前は大地さんが「<アプリ>.tailor-pet｜キャラ」の形に付け直した：karte.tailor-pet係｜チョッパー、kpi.tailor-pet｜ナミ、mypage.tailo-pet｜サンジ（アイコンは大地さんが付ける）
+- 2026-12-01 PR の進め方（大地さんの決まり）：担当が作業役を立てて PR まで出し、checks が緑になったら『dev のどこを開いて何を確かめるか』をリンクつきで渡す → 大地さんが dev で実際に動かして確かめ → OK なら大地さんが main にマージ
+- 2026-12-01 みるペット（オンライン診療）は、お問い合わせ対応と開発を1つのボットにまとめる（大地さん）。元の mirpet｜窓口 を online.mirpet｜ゾロ にする。ブルックは使わない
+- 2026-12-01 ルフィの使い方：大地さんがここに投げる → ルフィが担当に割り振って進めさせる。Google Chat などの確認もルフィが入口（Orca の Google 接続は Gmail・カレンダー・連絡先だけ。Google Chat は Composio 経由なら読める）
+- 2026-12-01 新しいシステムやサービス（Composio など）は、大地さんが中身を理解してからつなぐ。つなぐ前に何をするものか説明して相談する。Google Chat はできれば Google の API で直接つなぎたい · from: another agent
+- 2026-12-01 ナミ（kpi.tailor-pet）は VetCare の計算の管理だけ。経理・労務・人事・総務・先生やスタッフの請求書は本部の担当（honbu.mirpet｜ブルック 案）。Google Chat は Google の API で直接つなぐ方針。このMacの GitHub：gh＝mirpet-claude、個人の鍵＝shibaron-nakahara、Mirpet-nakahara はつないでいない（ブラウザだけ） · from: another agent
+- 2026-12-01 追加の担当：mirpet.HQ｜ブルック＝みるペット本部（経理・労務・人事・総務・先生の請求書）、lp.tailor-pet｜ビビ＝公開サイト・LP・ツールのページ · from: another agent
