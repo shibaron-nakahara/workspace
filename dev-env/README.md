@@ -14,12 +14,18 @@
 ## Orca のボットの形
 
 - 秘書｜ルフィ：全社の開発と頼みの入口
-- 担当ボット（名前は「部門｜係」、中身はワンピースのキャラ）
-  - VetCare｜カルテ係（チョッパー）：tailor の apps/karte
-  - VetCare｜マイページ係（サンジ）：tailor の apps/mypage
-  - VetCare｜kpi係（ナミ）：tailor の apps/kpi・apps/billing
-- 窓口
-  - みるペット窓口：みるペットのオンライン診療へのお問い合わせ
+- 担当ボット（名前は「担当｜キャラ」）
+  - karte.tailor-pet係｜チョッパー：電子カルテ（tailor の apps/karte）
+  - mypage.tailor-pet｜サンジ：マイページ・会員・申込（apps/mypage）
+  - kpi.tailor-pet｜ナミ：VetCare の計算の管理（apps/kpi・apps/billing）
+  - line.tailor-pet｜ジンベエ：LINE・リッチメニュー・配信（apps/line）
+  - lp.tailor-pet｜ビビ：公開サイト・LP・ツールのページ
+  - mirpet.TM｜ゾロ：みるペットのオンライン診療（お問い合わせと mirpet-app の開発）
+  - mirpet.HQ｜ブルック：みるペット本部（経理・労務・人事・総務・先生の請求書）
+- PR の進め方
+  - 担当が作業役を立てて PR まで出す
+  - checks が緑になったら「PR のリンク・dev で開く場所・何を押して何が見えれば OK か」を中原さんに渡す
+  - 中原さんが dev で確かめて main にマージする
 - 横断のクルー
   - フランキー：仕組み（CI・デプロイ・GitHub の設定）
   - ロビン：調べもの・記録
