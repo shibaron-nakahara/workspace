@@ -9,6 +9,8 @@
   - `scripts/sync-orca-bots.sh` が毎晩写して保存する。手で直さない（直すのはボット側）
 - `grok-bot/`
   - Grok Bot の設定の記録（ボットの配置・連絡ルールなど）
+- `tools/`
+  - このパソコンで動かす小さな道具（例：`tools/google-chat-mcp/` Google Chat を読むだけの MCP サーバー）
 - `dev-env/`
   - このパソコンの開発環境の記録（Orca・Claude Code・GitHub のアカウントの使い分けなど）
 
