@@ -21,3 +21,10 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 新しいシステムやサービス（Composio など）は、大地さんが中身を理解してからつなぐ。つなぐ前に何をするものか説明して相談する。Google Chat はできれば Google の API で直接つなぎたい · from: another agent
 - 2026-12-01 ナミ（kpi.tailor-pet）は VetCare の計算の管理だけ。経理・労務・人事・総務・先生やスタッフの請求書は本部の担当（honbu.mirpet｜ブルック 案）。Google Chat は Google の API で直接つなぐ方針。このMacの GitHub：gh＝mirpet-claude、個人の鍵＝shibaron-nakahara、Mirpet-nakahara はつないでいない（ブラウザだけ） · from: another agent
 - 2026-12-01 追加の担当：mirpet.HQ｜ブルック＝みるペット本部（経理・労務・人事・総務・先生の請求書）、lp.tailor-pet｜ビビ＝公開サイト・LP・ツールのページ · from: another agent
+- 2026-12-01 横断の3人も担当つきにした：infra｜フランキー＝CI・デプロイ・GitHub 設定・部品の更新、ops.tailor-pet｜ロビン＝シフト・会議・マニュアルの確認と記録、qa｜ウソップ＝全部の PR を中原さんに渡す前に dev で確かめる。古いチョッパー・ナミは中原さんが消した
+- 2026-12-01 テストの写真（スクショ）は要らない（大地さん）。CI は失敗したときだけ写真、ウソップの確認と報告は結果（OK／NG）を文字で。Google Cloud は1つのプロジェクトにまとめて、中で用途ごとに費用を分けて見たい · from: another agent
+- 2026-12-01 PR は checks（E2E 含む）が緑なら、ウソップを通さず担当から直接大地さんへ渡す（大地さん）。tailor の名簿に足すのは宮本さん（tsmiyamoto）だけ、澤谷先生は足さない · from: another agent
+- 2026-12-01 関連会社のボットは「1社1体」から始め、頼みが増えたら分ける（大地さん OK）。キャラは会社ごとに作品を分けたい（Grok Bot＝銀魂、Orca のみるペット＝ワンピース） · from: another agent
+- 2026-12-01 関連会社の作品（大地さん）：LIVES＝鬼滅の刃（炭治郎）、AIS＝呪術廻戦（五条）、SHIBARON＝ヒロアカ（デク）、ケアカンパニー＝葬送のフリーレン（フリーレン）、Ceed＝怪獣8号（カフカ）。1社1体 · from: another agent
+- 2026-12-01 Google Cloud は2つに分ける（大地さん）：社外向け＝Mirpet-Project（飼い主さまのログイン・地図・マイページの AI。同意画面は外部・本番）、社内向け＝Mirpet Automation（Orca・Grok Bot・Claude Code など社内の道具。同意画面は内部）。鍵はつなぎ先ごとに分けて名前でわかるようにする · from: another agent
+- 2026-12-01 Google Chat は読むだけの道具『google-chat』でみるペット側のボットとルフィが読める（社内向け Mirpet Automation の鍵、トークンは ~/.config/google-chat-mcp/。関連会社のボットには入れない）。Gmail などは Orca の Google 接続（daichi.nakahara@mirpet.co.jp）。ボットごとの Google の使用オンは大地さんにしかできない
