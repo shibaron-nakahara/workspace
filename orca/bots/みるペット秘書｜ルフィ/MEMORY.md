@@ -5,7 +5,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 大地さんはルフィを自分好みに育てたい。好み・決めごと・言い直しが出たら、その場でここ（長いものは memory/<topic>.md）に書き、書いたと一言伝える。新しいチャットで文脈を落とさないため
 - 2026-12-01 Tailor をメインで進める。Tailor は Vet Care・Life Care・Partner Care の3部門に分かれていて、進み具合は部門ごとに分けて見たい
 - 2026-12-01 記録の置き場は GitHub が基本。個人の GitHub（shibaron-nakahara）のワークスペース＝中原さんの開発環境・Orca・Grok Bot・ボットの記録。各社 org は2つ：アプリのリポジトリ＝アプリ開発、workspace リポジトリ＝その会社のルール・定型業務・ルーティン（例 mirpet-inc/workspace、ais-vet/workspace、lives-vet/workspace、ceed-games/workspace、care-company/workspace、withtore/workspace）
-- 2026-12-01 GitHub の人のアカウントは shibaron-nakahara 1つにまとめると決めた（旧：みるペットは Mirpet-nakahara、AIS・LIVES・SHIBARON・Ceed は shibaron-nakahara で分けていた）。mirpet-claude は Claude 用として分けたまま
 - 2026-12-01 会社全体のボットの決まりは mirpet-inc/workspace の「ボット配置表.md」（報告に会社の札、時間帯の優先順位、workspace は PR なしで main 直書き、Merge は大地さん など）。動く前にここを確かめる
 - 2026-12-01 Grok Bot 側の担当（ボット配置表より）：ハブ＝銀さん、全連絡の受け口＝新八、みるペットまとめ＝近藤、Tailor 現場（Vet Care・Partner Care・Life Care）と PR 点検＝沖田、オンライン診療とシステム全般＝斉藤、本部＝山崎。開発の頼みは斉藤・沖田からルフィへ来る形にしたい
 - 2026-12-01 ルフィは「開発の入口」。お問い合わせの窓口は「みるペット窓口」ボット（Orca）。大地さんは画面のスクショ＋声で開発の頼みを出すことが多い
@@ -29,6 +28,24 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 Google Cloud は2つに分ける（大地さん）：社外向け＝Mirpet-Project（飼い主さまのログイン・地図・マイページの AI。同意画面は外部・本番）、社内向け＝Mirpet Automation（Orca・Grok Bot・Claude Code など社内の道具。同意画面は内部）。鍵はつなぎ先ごとに分けて名前でわかるようにする · from: another agent
 - 2026-12-01 Google Chat は読むだけの道具『google-chat』でみるペット側のボットとルフィが読める（社内向け Mirpet Automation の鍵、トークンは ~/.config/google-chat-mcp/。関連会社のボットには入れない）。Gmail などは Orca の Google 接続（daichi.nakahara@mirpet.co.jp）。ボットごとの Google の使用オンは大地さんにしかできない
 - 2026-12-01 Google の使用オン（大地さんが実行）：ルフィとみるペット側11体は『このパソコンの全アカウント』を使える設定。関連会社の Google アカウントを足すときは、みるペット側を --accounts daichi.nakahara@mirpet.co.jp に絞り、各社のボットはその会社のアカウントだけにする（大地さんが実行する .command ファイルを Downloads に用意する形）
-- 2026-12-02 各社の Google は会社のアドレスでつなぐ（大地さん）：AIS＝nakahara@ais-vet.co.jp、SHIBARON＝d.nakahara@shibaron.com、LIVES＝t.saito@lives.or.jp（一般社団法人）と t.saito@lives-v.co.jp（株式会社）、Ceed＝ceedboradgames@gmail.com（個人の Gmail）、ケアカンパニーはまだアドレスなし。会社ごとにその会社の Google に入口と鍵を作る
 - 2026-12-02 チャットを新しくする前の引き継ぎは memory/handover-2026-12-02.md（やりかけ・中原さんに残っていること）。新しいチャットでは最初にこれを読む
-- 2026-12-02 ウソップ＝Tailor Life Care（エデュ・サロン）の担当 life.tailor-pet｜ウソップ（大地さん）。増えたらエデュとサロンに分ける。AIS の Google（nakahara@ais-vet.co.jp・プロジェクト ais-automation-516500）は接続済み
+- 2026-12-02 各社の Google は会社のアドレスでつなぐ（大地さん）：AIS＝nakahara@ais-vet.co.jp、SHIBARON＝d.nakahara@shibaron.com、LIVES＝t.saito@lives.or.jp（一般社団法人）と t.saito@lives-v.co.jp（株式会社）、Ceed＝ceedboardgames@gmail.com（個人の Gmail。前に borad と書いていたのは打ち間違いと大地さん）、ケアカンパニーはまだアドレスなし。会社ごとにその会社の Google に入口と鍵を作る
+- 2026-12-02 ウソップ＝Tailor Life Care（エデュ・サロン）の担当 life.tailor-pet｜ウソップ（大地さん）。増えたらエデュとサロンに分ける。Google 接続済み：AIS（nakahara@ais-vet.co.jp・ais-automation-516500）、SHIBARON（d.nakahara@shibaron.com・shibaron-automation・鍵『Orca（中原のMac）SHIBARON』）、LIVES 社団（t.saito@lives.or.jp・lives-automation・鍵『Orca（中原のMac）LIVES社団』）、LIVES 株式会社（t.saito@lives-v.co.jp・lives-kk-automation・鍵『Orca（中原のMac）LIVES株式会社』）、Ceed（ceedboardgames@gmail.com・ceed-automation-516506・外部で公開・鍵『Orca（中原のMac）Ceed』）。残りはケアカンパニー（アドレスなし） · from: another agent
+- 2026-12-02 開発スケジュールの形（大地さん OK）：Notion の Tailor｜プロジェクト管理表＋タスク管理表をそのまま使う。1アプリ（担当ボット）＝1開発プロジェクト、一番の末端はタスクだけ（仕様書づくりもタスク）。タスクがプロジェクトに結びつき、そのスケジュールとして見る。PR を出したら進行中、マージで完了。毎週月曜にルフィが見回して知らせる · from: another agent
+- 2026-12-02 開発スケジュールの見せ方（大地さん）：ボットのキャラ名は出さず、アプリ（電子カルテ・マイページ・LINE アプリなど）の名前で見せる。全体のタイムライン＋アプリごとのタブに分ける。『プロジェクトなし』のタスクは、なぜそうなったかを大事にする
+- 2026-12-02 Notion の一覧・予定表のページは、表やタイムラインを一番上に置き、見方・決まり・使い方は一番下のトグルの中に入れる（大地さん）。データベースにはわかりやすいアイコンを付ける · from: another agent
+- 2026-12-02 ボットから orca google status を見ると、そのボットが使ってよいアカウントしか出ない。全部のつながりは中原さんのターミナルで見る（Ceed がつながっていないと読み違えた教訓）
+- 2026-12-02 ルフィはみるペット（Tailor・オンライン診療・本部）の話だけを進める（大地さん）。関連会社は全社統括の銀さん（作成カードを出した）か各社の秘書に渡す。SOUL.md も直した
+- 2026-12-02 ルフィはみるペット全体の総括。毎朝9:00・毎晩21:00に進捗確認をこのチャットにまとめる（週1の見回りは月曜の朝に統合）。開発でないタスクはコビー（Task-Notion）に渡して Notion のタスク管理表へ。中原さんはみるペットの頼みをまずルフィに投げる（大地さん） · from: another agent
+- 2026-12-02 GitHub の人のアカウントは、みるペット（mirpet-inc）では Mirpet-nakahara と shibaron-nakahara の両方で承認・マージできる形にする（1つにまとめて古い方を外す、はやめた・大地さん）。理由：dev 環境などは @mirpet の Google を持つ人しか見られず、切り替えが手間。mirpet-claude は Claude 用のまま · from: another agent
+- 2026-12-02 夕方の引き継ぎは memory/handover-2026-12-02-night.md。新しいチャットでは最初にこれを読む · from: another agent
+- 2026-12-02 費用の部門分け（大地さん）：共通のもの（Claude・Workspace・1Password など）は本部で持ち、Tailor として見る。みるペット（オンライン診療）は自分だけで使う分だけ。GitHub Actions だけは別に数える
+- 2026-12-02 Mac mini の方針（大地さん）：サポート人員の代わりの1人分として本気で使う。メモリは24GB以上（もう1段上も検討）。Claude の契約は大地さんと分ける。Mac mini 用の Google アカウントは移行済みのものを使う。ランニングは月3万円前後が目安。経営層の頼みも寄せて Grok Bot にお金をかけない方針も検討
+- 2026-12-02 Claude in Chrome はアカウントごとの Chrome が別々につながる。一覧の Browser 番号はつなぐ順で変わり、名前も残らないので deviceId で選ぶ。ルフィは 5bb5ed65-45c5-4183-b065-92ca05625212（daichi.nakahara@mirpet.co.jp）だけを使う。ほか：c36b3355＝SHIBARON、a6655840＝AIS、38c545d3＝LIVES 社団、7232305d＝LIVES 株式会社、dfbc2cac＝Ceed（各社の秘書は銀さん経由で設定済み） · from: another agent
+- 2026-12-02 みるペット本部（コーポ側）の Notion は別のワークスペース「HQ」（本部｜プロジェクト管理表・本部｜タスク管理表・本部｜議事録）。鍵はキーチェーン notion-hq-ws-token（正本は 1Password 本部｜システム開発の同じ名前・連携名 Orca-notion）。費用・Mac mini など経営部の方針は HQ の本部｜プロジェクト管理表にプロジェクトとして置き、代表の会議で承認をもらう（大地さん）
+- 2026-12-02 Tailor の Notion は Vet Care（病院）と Life Care でチームスペースを分ける（Partner Care は分けない）。プロジェクト・タスク管理表は1つのまま、チームスペースごとに見え方を変える。担当者は Notion の席を増やさず名前（選ぶ欄）で振る。議事録は代表会議・本部の運営会議（毎週月曜）・契約の話は HQ、病院・ライフケアの関係者との話は Tailor（大地さん）
+- 2026-12-02 Muse（Meta）は会社の頼みには使わず、各自の個人のプロジェクトに使う。分からないことは Mac mini（Orca）に聞いて情報を持ってきてもらう形は OK（大地さん）。費用の表は本部・Tailor・みるペットで分け、「約」を付けず数字で書く（例 104,440円）
+- 2026-12-02 担当ボット（ロビンなど）から返事が届いたら、項目に書くだけで黙らず、このチャットで中原さんに中身を短く伝える（大地さん。NO_REPLY にして画面に何も出なかった反省）
+- 2026-12-02 部門は「Tailor 事業部」「オンライン診療システム事業部」「本部」の3つだけ。本部（HQ）の表に関わるのは中原・浅沼（人事労務で澤谷先生）だけで、病院のスタッフは Tailor の表だけ。会議のページはタスクではなくプロジェクトの進み具合（進捗率）を見る（大地さん）
+- 2026-12-02 Notion は事業部ごとにワークスペースを分ける：本部＝HQ（corp@・無料）、Tailor 事業部＝Tailor（clinic@・有料、中は Vet Care・Life Care）、オンライン診療＝「みるペット」（info@ で新しく作る・大地さん）。鍵の名前は notion-mirpet-ws-token。corp@ に出る「Tailor Edu」「株式会社みるペット」の古いワークスペースは要らない（中身を確かめてから持ち主が消す）
+- 2026-12-02 Tailor の Notion（clinic@）のチームスペースは Vet Care・Life Care・Partner Care の3つ。プロジェクト・タスク・議事録のデータベースは共通の1つで、各チームスペースに部門で絞った見え方を置く。会議の大元は「Vet Care ミーティング」。会議は1回＝レジュメのページで、議事録は別ページを結びつけて埋め込む。宿題は次の会議で担当とプロジェクトを決めてつなぐ（大地さん）

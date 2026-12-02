@@ -1,6 +1,9 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-02 中原さんの決まり：項目を「待機中（Waiting）」にしない。だれかが動いていれば「進行中」、中原さんの答えが要れば「要対応」のどちらかにする · from: another agent
+- 2026-12-02 アニコムへの送り元：Soleil は soleilpc_ebisu@mirpet.co.jp（中原さんは mirpet.cio.jp と書いた・打ち間違いと判断）、Tailor Vet Care は clinic@mirpet.co.jp · from: another agent
+- 2026-12-02 Notion の開発スケジュール：私のプロジェクトは「経営ダッシュボード開発」 https://app.notion.com/p/42adca8e61ac81fba814c3404cf331fd 。1開発＝1タスク（Tailor｜タスク管理表）。PR を出したら進行中、中原さんが main に入れたら完了と完了日、日付がずれたら直す。毎週月曜にルフィが見回す · from: another agent
 - 2026-12-02 中原さんの決定：予実管理は「Tailor 事業部」「みるペット全体」「オンライン診療事業部」の3つ全部で見たい。予算の元は経営管理部が Google（ドライブ）で持っている予実
 - 2026-12-02 中原さんの決定：予実管理のような大きな新機能は、新しい項目として立てて、作る前に中原さんと相談する
 - 2026-12-02 中原さんの決定：全体の構成にかかわる話（確認の流れ・仕組みなど）は、ルフィに回してよい

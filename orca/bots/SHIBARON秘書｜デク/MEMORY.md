@@ -1,3 +1,5 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+
+- 2026-12-02 Claude in Chrome を使うときは、最初に select_browser で deviceId c36b3355-2ddd-42a0-8d11-ec30c06039f6 を選ぶ。これが SHIBARON（d.nakahara@shibaron.com）の Chrome。一覧では Browser 1〜3 と出て名前では見分けられない（中原さんの決め） · from: another agent
