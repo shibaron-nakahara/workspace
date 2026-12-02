@@ -10,7 +10,7 @@
 - `grok-bot/`
   - Grok Bot の設定の記録（ボットの配置・連絡ルールなど）
 - `tools/`
-  - このパソコンで動かす小さな道具（例：`tools/google-chat-mcp/` Google Chat を読むだけの MCP サーバー）
+  - このパソコンで動かす小さな道具（例：`tools/google-chat-mcp/` Google Chat を読み、OK した文面を送る MCP サーバー）
 - `dev-env/`
   - このパソコンの開発環境の記録（Orca・Claude Code・GitHub のアカウントの使い分けなど）
 

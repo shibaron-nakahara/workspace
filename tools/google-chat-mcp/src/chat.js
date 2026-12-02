@@ -1,4 +1,5 @@
-// Google Chat API（読むだけ）の呼び出し。GET しか使わない。
+// Google Chat API の呼び出し。
+// 読むのは GET。書き込みは「メッセージを1通作る（POST spaces/…/messages）」だけ。編集・削除は呼ばない。
 const BASE = 'https://chat.googleapis.com/v1/';
 
 export class ChatReader {
@@ -20,6 +21,36 @@ export class ChatReader {
       const msg = e.response?.data?.error?.message || e.message;
       throw new Error(explain(status, msg));
     }
+  }
+
+  // メッセージを1通だけ送る。thread を付けるとそのスレッドへの返信（スレッドが無ければ送らずにエラー）。
+  async sendMessage({ space, text, thread }) {
+    const parent = await this.resolveSpace(space);
+    const body = { text };
+    const params = {};
+    if (thread) {
+      const t = thread.trim();
+      const threadName = t.startsWith('spaces/') ? t : `${parent}/threads/${t.replace(/^threads\//, '')}`;
+      if (!threadName.startsWith(`${parent}/threads/`)) {
+        throw new Error(`スレッド ${threadName} は送り先のスペース ${parent} のものではありません。送っていません。`);
+      }
+      body.thread = { name: threadName };
+      params.messageReplyOption = 'REPLY_MESSAGE_OR_FAIL';
+    }
+    const url = new URL(`${parent}/messages`, BASE);
+    for (const [k, v] of Object.entries(params)) url.searchParams.set(k, v);
+    try {
+      const res = await this.auth.request({ url: url.toString(), method: 'POST', data: body });
+      return { space: parent, message: res.data };
+    } catch (e) {
+      const status = e.response?.status;
+      const msg = e.response?.data?.error?.message || e.message;
+      throw new Error(explain(status, msg, 'send'));
+    }
+  }
+
+  async getSpace(name) {
+    return this.get(name);
   }
 
   async listSpaces({ type = 'all', limit = 200 } = {}) {
@@ -94,7 +125,11 @@ export class ChatReader {
   }
 }
 
-function explain(status, msg) {
+function explain(status, msg, kind = 'read') {
+  if (kind === 'send' && status === 403)
+    return `送る許可がありません。送る許可を足したあとに npm run login をやり直したか・そのスペースの参加者か を確かめてください。送っていません。（${msg}）`;
+  if (kind === 'send' && status === 400 && /thread/i.test(msg))
+    return `返信先のスレッドが見つかりません。新しいスレッドには送っていません。（${msg}）`;
   if (status === 401) return `ログインが切れています。tools/google-chat-mcp で npm run login をやり直してください。（${msg}）`;
   if (status === 403)
     return `読む許可がありません。Chat API が有効か・Chat アプリの構成が済んでいるか・そのスペースの参加者か を確かめてください。（${msg}）`;
@@ -134,4 +169,13 @@ export function slimMessage(m) {
       ? m.emojiReactionSummaries.map((r) => ({ emoji: emojiLabel(r.emoji), count: r.reactionCount }))
       : undefined,
   };
+}
+
+// 送ったメッセージを開く URL（Chat の画面の形：room/スペース/スレッド/メッセージ）
+export function messageUrl(m) {
+  const spaceId = m.name?.split('/')[1];
+  const threadId = m.thread?.name?.split('/').pop();
+  const msgId = m.name?.split('/').pop()?.split('.')[0];
+  if (!spaceId || !threadId || !msgId) return undefined;
+  return `https://chat.google.com/room/${spaceId}/${threadId}/${msgId}`;
 }

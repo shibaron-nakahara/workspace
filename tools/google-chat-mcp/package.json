@@ -1,8 +1,8 @@
 {
   "name": "google-chat-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Google Chat を読むだけの MCP サーバー（このパソコンだけで動く）",
+  "description": "Google Chat を読んで、OK をもらった文面を送る MCP サーバー（このパソコンだけで動く）",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

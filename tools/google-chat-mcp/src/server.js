@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// Google Chat を読むだけの MCP サーバー（stdio）。
+// Google Chat の MCP サーバー（stdio）。読む道具4つ＋送る道具1つ（send_message）。
 // 起動: node tools/google-chat-mcp/src/server.js
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
-import { loadAuthorizedClient } from './auth.js';
-import { ChatReader, slimMessage, slimSpace, emojiLabel } from './chat.js';
+import fs from 'node:fs';
+import { loadAuthorizedClient, SEND_SCOPE, SEND_LOG_PATH } from './auth.js';
+import { ChatReader, slimMessage, slimSpace, emojiLabel, messageUrl } from './chat.js';
 import { toRfc3339, jst } from './time.js';
 
 let reader;
@@ -26,7 +27,7 @@ const wrap = (fn) => async (args) => {
 
 const readOnly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 
-const server = new McpServer({ name: 'google-chat', version: '0.1.0' });
+const server = new McpServer({ name: 'google-chat', version: '0.2.0' });
 
 server.registerTool(
   'list_spaces',
@@ -118,6 +119,82 @@ server.registerTool(
       hasReaction: list.length > 0,
       count: list.length,
       reactions: list.map((r) => ({ emoji: emojiLabel(r.emoji), user: r.user?.name, userType: r.user?.type })),
+    };
+  }),
+);
+
+// 送った記録：~/.config/google-chat-mcp/sent.log に1行ずつ（日時・スペース・本文の先頭）
+function logSent(entry) {
+  try {
+    fs.appendFileSync(SEND_LOG_PATH, JSON.stringify(entry) + '\n', { mode: 0o600 });
+  } catch {
+    // 記録に失敗しても、送ったこと自体は結果で返す
+  }
+}
+
+const head = (t, n = 40) => (t.length > n ? `${t.slice(0, n)}…` : t);
+
+server.registerTool(
+  'send_message',
+  {
+    title: 'メッセージを送る（中原さんの名前で）',
+    description: [
+      'Google Chat のスペースにメッセージを1通送る。送った言葉は中原さんのアカウントから送ったことになる。',
+      '【必ず守る】中原さんが文面を OK したものだけ送る。',
+      '送る前に、チャットで中原さんに「送り先のスペース名」と「本文（少なくとも先頭）」を見せて、OK をもらってから呼ぶこと。',
+      'OK をもらった文面から1文字も変えない。変えたくなったら、もう一度見せて OK をもらう。',
+      '1回の呼び出しで送るのは1通だけ。何通も送るときは、1通ずつ OK をもらって1回ずつ呼ぶ。',
+      'thread を付けると、そのスレッドへの返信になる（スレッドが見つからないときは送らずにエラー）。',
+      'space に表示名を使ったとき、当てはまるスペースが複数あれば送らずにエラーになる。',
+      '送ったら、返ってきた URL を中原さんに伝える。',
+    ].join('\n'),
+    inputSchema: {
+      space: z.string().min(1).describe('送り先：spaces/… の名前、またはスペースの表示名（例：システム改修依頼）'),
+      text: z.string().min(1).max(4000).describe('本文。中原さんが OK した文面をそのまま'),
+      thread: z
+        .string()
+        .optional()
+        .describe('返信先のスレッド（spaces/…/threads/… または threads/ の後ろの ID）。付けなければ新しいスレッド'),
+      approved: z
+        .literal(true)
+        .describe('中原さんがこの送り先と文面を OK したら true。OK をもらっていなければ呼ばない'),
+    },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true },
+  },
+  wrap(async ({ space, text, thread }) => {
+    const r = getReader();
+    if (!r.auth.grantedScopes?.includes(SEND_SCOPE)) {
+      throw new Error(
+        'まだ送る許可がありません。中原さんが tools/google-chat-mcp で npm run login をやり直し、「メッセージの作成」を「許可」する必要があります（dev-env/google-chat.md）。送っていません。',
+      );
+    }
+    if (!text.trim()) throw new Error('本文が空です。送っていません。');
+    const sent = await r.sendMessage({ space, text, thread });
+    const m = sent.message;
+    let displayName = null;
+    try {
+      displayName = (await r.getSpace(sent.space)).displayName || null;
+    } catch {
+      // 名前が取れなくても送れたことは返す
+    }
+    const url = messageUrl(m);
+    logSent({
+      time: jst(m.createTime || new Date().toISOString()),
+      space: sent.space,
+      spaceName: displayName,
+      thread: m.thread?.name,
+      message: m.name,
+      head: head(text),
+    });
+    return {
+      sent: true,
+      space: sent.space,
+      spaceName: displayName,
+      message: m.name,
+      thread: m.thread?.name,
+      url,
+      createTimeJst: jst(m.createTime),
+      textHead: head(text),
     };
   }),
 );

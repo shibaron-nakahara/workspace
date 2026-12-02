@@ -47,7 +47,9 @@ const done = new Promise((resolve, reject) => {
       if (!tokens.refresh_token) throw new Error('長く使える鍵（refresh token）が返ってきませんでした。もう一度やり直してください。');
       const granted = (tokens.scope || '').split(' ');
       const extra = granted.filter((s) => s.includes('/auth/chat') && !SCOPES.includes(s));
-      if (extra.length) throw new Error(`読むだけ以外の許可が付いています: ${extra.join(', ')}`);
+      if (extra.length) throw new Error(`決めた以外の許可が付いています: ${extra.join(', ')}`);
+      const missing = SCOPES.filter((s) => !granted.includes(s));
+      if (missing.length) console.log(`注意：次の許可が付いていません（その道具は使えません）: ${missing.join(', ')}`);
       writePrivateFile(TOKEN_PATH, JSON.stringify(tokens, null, 2));
       send('ログインできました。このタブは閉じてかまいません。');
       clearTimeout(timer);
