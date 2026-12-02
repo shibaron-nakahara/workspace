@@ -28,3 +28,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 関連会社の作品（大地さん）：LIVES＝鬼滅の刃（炭治郎）、AIS＝呪術廻戦（五条）、SHIBARON＝ヒロアカ（デク）、ケアカンパニー＝葬送のフリーレン（フリーレン）、Ceed＝怪獣8号（カフカ）。1社1体 · from: another agent
 - 2026-12-01 Google Cloud は2つに分ける（大地さん）：社外向け＝Mirpet-Project（飼い主さまのログイン・地図・マイページの AI。同意画面は外部・本番）、社内向け＝Mirpet Automation（Orca・Grok Bot・Claude Code など社内の道具。同意画面は内部）。鍵はつなぎ先ごとに分けて名前でわかるようにする · from: another agent
 - 2026-12-01 Google Chat は読むだけの道具『google-chat』でみるペット側のボットとルフィが読める（社内向け Mirpet Automation の鍵、トークンは ~/.config/google-chat-mcp/。関連会社のボットには入れない）。Gmail などは Orca の Google 接続（daichi.nakahara@mirpet.co.jp）。ボットごとの Google の使用オンは大地さんにしかできない
+- 2026-12-01 Google の使用オン（大地さんが実行）：ルフィとみるペット側11体は『このパソコンの全アカウント』を使える設定。関連会社の Google アカウントを足すときは、みるペット側を --accounts daichi.nakahara@mirpet.co.jp に絞り、各社のボットはその会社のアカウントだけにする（大地さんが実行する .command ファイルを Downloads に用意する形）
+- 2026-12-02 各社の Google は会社のアドレスでつなぐ（大地さん）：AIS＝nakahara@ais-vet.co.jp、SHIBARON＝d.nakahara@shibaron.com、LIVES＝t.saito@lives.or.jp（一般社団法人）と t.saito@lives-v.co.jp（株式会社）、Ceed＝ceedboradgames@gmail.com（個人の Gmail）、ケアカンパニーはまだアドレスなし。会社ごとにその会社の Google に入口と鍵を作る
