@@ -5,16 +5,20 @@ import os from 'node:os';
 import path from 'node:path';
 import { OAuth2Client } from 'google-auth-library';
 
-// 読むだけの許可。書き込み・送信・削除の許可はここに足さないこと。
+// 許可：読む2つ＋メッセージを送る1つ（2026-12-02 足した）。
+// 編集・削除・スペースの作成などの許可はここに足さないこと。
+export const SEND_SCOPE = 'https://www.googleapis.com/auth/chat.messages.create';
 export const SCOPES = [
   'https://www.googleapis.com/auth/chat.spaces.readonly',
   'https://www.googleapis.com/auth/chat.messages.readonly',
+  SEND_SCOPE,
 ];
 
 export const CONFIG_DIR =
   process.env.GOOGLE_CHAT_MCP_DIR || path.join(os.homedir(), '.config', 'google-chat-mcp');
 export const CLIENT_PATH = path.join(CONFIG_DIR, 'client_secret.json');
 export const TOKEN_PATH = path.join(CONFIG_DIR, 'token.json');
+export const SEND_LOG_PATH = path.join(CONFIG_DIR, 'sent.log');
 
 export function readClientConfig() {
   if (!fs.existsSync(CLIENT_PATH)) {
@@ -53,6 +57,8 @@ export function loadAuthorizedClient() {
   const tokens = JSON.parse(fs.readFileSync(TOKEN_PATH, 'utf8'));
   const client = new OAuth2Client({ clientId, clientSecret });
   client.setCredentials(tokens);
+  // 保存済みトークンに付いている許可（送る許可があるかの確かめに使う）
+  client.grantedScopes = String(tokens.scope || '').split(' ').filter(Boolean);
   client.on('tokens', (t) => {
     const merged = { ...tokens, ...t };
     if (!t.refresh_token) merged.refresh_token = tokens.refresh_token;
