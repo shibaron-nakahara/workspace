@@ -30,3 +30,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 Google Chat は読むだけの道具『google-chat』でみるペット側のボットとルフィが読める（社内向け Mirpet Automation の鍵、トークンは ~/.config/google-chat-mcp/。関連会社のボットには入れない）。Gmail などは Orca の Google 接続（daichi.nakahara@mirpet.co.jp）。ボットごとの Google の使用オンは大地さんにしかできない
 - 2026-12-01 Google の使用オン（大地さんが実行）：ルフィとみるペット側11体は『このパソコンの全アカウント』を使える設定。関連会社の Google アカウントを足すときは、みるペット側を --accounts daichi.nakahara@mirpet.co.jp に絞り、各社のボットはその会社のアカウントだけにする（大地さんが実行する .command ファイルを Downloads に用意する形）
 - 2026-12-02 各社の Google は会社のアドレスでつなぐ（大地さん）：AIS＝nakahara@ais-vet.co.jp、SHIBARON＝d.nakahara@shibaron.com、LIVES＝t.saito@lives.or.jp（一般社団法人）と t.saito@lives-v.co.jp（株式会社）、Ceed＝ceedboradgames@gmail.com（個人の Gmail）、ケアカンパニーはまだアドレスなし。会社ごとにその会社の Google に入口と鍵を作る
+- 2026-12-02 チャットを新しくする前の引き継ぎは memory/handover-2026-12-02.md（やりかけ・中原さんに残っていること）。新しいチャットでは最初にこれを読む
+- 2026-12-02 ウソップ＝Tailor Life Care（エデュ・サロン）の担当 life.tailor-pet｜ウソップ（大地さん）。増えたらエデュとサロンに分ける。AIS の Google（nakahara@ais-vet.co.jp・プロジェクト ais-automation-516500）は接続済み
