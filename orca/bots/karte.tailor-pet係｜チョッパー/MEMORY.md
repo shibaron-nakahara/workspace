@@ -1,6 +1,9 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-03 中原さんの好み（画面の作り）：入力欄をたくさん並べるより、進み具合のバーを見ながら上から順に選んでいくだけの形がよい。中身は事実だけを自動で入れ、足す文章は自分で書くか AI で作る形にして、手間をほとんどかけないようにする。
+- 2026-12-03 中原さんの好み（注意の見せ方）：注意の項目は、背景を赤にせず、字の色を赤にする。
+- 2026-12-03 中原さんの決め：本番の保険情報で空になっている欄は、旧アニレセのデータから入れてよい。証券番号だけでなく、保険期間の始まりと終わり、保険契約者の名前なども全部入れる。
 - 2026-12-02 中原さんの決め：旧アニレセの過去データは、アニレセ社から受け取った ZIP（中原さんのダウンロードフォルダにあり、中原さんが解凍済み）を元にしてよい。保険証券番号のほかにも、ここから新カルテへ入れたいデータがあれば入れてよい。
 - 2026-12-02 中原さんの好み（画面の言葉）：ボタンは「設定」「解除」のように短い言葉だけにし、設定と解除でボタンの色を分ける。今の状態を示す札・見出しは体言止めにする（例：「テスト世帯にする」ではなく状態を名詞で示す）。
 - 2026-12-02 中原さんの指摘：dev での確かめ方は「どの画面を開き、どこを押し、何が見えれば OK か」まで画面の言葉で細かく書く。ざっくりした説明だと何をすればいいかわからない。
@@ -10,3 +13,9 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 中原さんの決め：PR は E2E を含む checks が緑になったら、ウソップを通さず直接中原さんに渡す（ウソップへの dev 確認は頼まない）。報告にスクショは付けない（求められたときだけ）。 · from: another agent
 - 2026-12-02 中原さんの決め（開発スケジュール）：カルテの開発は Notion「Tailor｜プロジェクト管理表」の「電子カルテの開発（karte.tailor-pet.com）」https://app.notion.com/p/42adca8e61ac810e9504f1f54cdc191a で管理する。1つの開発＝「Tailor｜タスク管理表」の1タスク（プロジェクトに結ぶ・進み具合・実行日・〆切・完了条件・本文に PR）。PR を出したら進行中、main に入ったら完了と完了日。日付がずれたら自分で直す。毎週月曜にルフィが見回す。 · from: another agent
 - 2026-12-02 中原さんの決め：仕組みの側（練習用の環境・CI）の赤が残ったままの PR はマージしない。直しが入って緑になってから渡す。流し直しは料金がかかるので、フランキーの知らせを待ってから1回にまとめる。 · from: another agent
+- 2026-12-03 中原さんの決め：フランキーの CI・練習用 DB の直し（tailor #352・#326）が終わるまで開発を保留。新しい作業役・新しい PR・E2E や checks の流し直しはしない。今ある PR はそのまま。再開はルフィが知らせる。Notion の整理など CI を回さない仕事は続けてよい。 · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara <https://github.com/mirpet-inc/tailor/pull/328>
+- 2026-12-03 引き継ぎ：開いている PR・作業役・再開の順番は memory/handoff-2026-12-03.md（正本は Items と Notion）。 · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara; GitHub mirpet-inc/tailor, mirpet-claude
+- 2026-12-03 流し直しの決まり（フランキー・中原さん経由）：tailor #354 が main に入るまで、同じアプリ（カルテ）の PR を同時に流さない（1本の checks が終わってから次）。#354 のあとの流し直しは Actions の Re-run ではなく main の取り込み（Update branch と同じ）で1本1回。 · from: another agent
+- 2026-12-03 中原さんの好み（設定などの画面）：説明が多く AI っぽい画面は使いづらい。見出しとボタンは短い言葉（例：「送信履歴」「テスト送信」）。決まりや説明の文は一番下にトグル（開け閉め）で置く。スイッチは1つの「送信 オン／オフ」にまとめ、同じ意味の切り替えを2つ並べない。
+- 2026-12-03 中原さんの決め（マニュアル）：カルテの変更が main にマージされたら、そのたびにロビン（bot:ops.tailor-pet｜ロビン）に handoff で「何が変わったか（画面・操作・言葉）と PR のリンク」を知らせる。画面や操作が変わらない直し（試験・仕組みだけ）は知らせない。 · from: another agent
+- 2026-12-03 中原さんの決め（仕組みの頼み）：CI・デプロイ・GitHub・Google Cloud・部品の更新などの頼みは、Notion「開発環境構築｜CI・GitHub・クラウド」https://app.notion.com/p/42adca8e61ac811a9d29cadfb62305af にタスクで入れる（フランキーが平日の朝に読む）。急ぎ（開発が止まっている等）はタスクを入れたうえでフランキーにも handoff。 · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara; GitHub mirpet-inc/tailor, mirpet-claude; GitHub mirpet-inc/tailor, shibaron-nakahara

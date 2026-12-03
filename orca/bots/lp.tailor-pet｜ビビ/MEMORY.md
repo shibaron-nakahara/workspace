@@ -1,6 +1,13 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+
+- 2026-12-03 中原さんの決め（ルフィ経由）：仕事は Notion の自分のプロジェクト（Tailor｜プロジェクト管理表で担当ボット＝ビビ）のタスクとして進め、タスクには必ず〆切。ほかのクルーへの頼みは相手のプロジェクトに〆切つきタスク＋急ぎは handoff。担当外・重なりはルフィへ handoff（消さない）。ルフィが朝晩に〆切を見る。 · from: another agent
+- 2026-12-03 中原さんの決め（ルフィ経由）：CI・デプロイ・GitHub・Google Cloud・部品の更新などの仕組みの頼みは、Tailor の Notion のプロジェクト「開発環境構築｜CI・GitHub・クラウド」（https://app.notion.com/p/42adca8e61ac811a9d29cadfb62305af 、担当フランキー）にタスクで入れる。フランキーが平日の朝に未着手から進める。急ぎ（開発が止まっているなど）は、タスクを入れたうえでフランキーへ直接 handoff も送る。 · from: another agent; Automation 公式サイトの PR の流し直しの順番待ち; Automation 公式サイトの PR の流し直しの続き（#275 → #274）; Automation 公式サイトの PR の流し直しの続き（#274 の結果）
+- 2026-12-03 中原さんの決め（ルフィ経由）：公式サイト・LP の変更が main に入ったら、そのたびにロビン（ops.tailor-pet｜ロビン）へ orchestration send の handoff で『何が変わったか（画面・操作・言葉）と PR のリンク』を知らせる。マニュアルはロビンがまとめて直す。画面や操作が変わらない直し（試験・仕組みだけ）は知らせない。 · from: another agent
+- 2026-12-03 フランキーから（ルフィ経由）：tailor #354 が main に入るまで、同じアプリの PR は同時に流さない（1本の checks が終わってから次）。#354 のあと止めていた PR を流し直すときは Actions の Re-run ではなく、PR 画面の Update branch で1本1回。作業役の仕様にも書く。 · from: another agent
+- 2026-12-03 引き継ぎ：今の作業と残りは memory/handoff-2026-12-03.md。開発スケジュール（Notion）の公式サイトの担当はビビ：PR を出したら「進行中」、main に入ったら「完了」と完了日、ずれたら日付を直す。 · from: another agent
+- 2026-12-03 中原さんの決め（ルフィ経由）：CI が混むので、PR の流し直しは1本1回まで・順番を守る（LINE → カルテ・マイページ → 各係）。 · from: another agent
 - 2026-12-02 中原さんの方針：入会の申込などの開発は GAS を使わず、Cloudflare で作る。
 - 2026-12-02 中原さんの決定：GAS が今している仕事のうち、PDF（契約書）を作る仕事は残す。ただし Google ドライブに入れる必要はなく、管理システムで他の診察の明細と一緒に見られて、出せればよい。
 - 2026-12-02 中原さんの決定：本番に必要な合言葉（秘密の値）を入れる作業は、作業役に任せてよい。

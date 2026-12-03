@@ -1,8 +1,14 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-03 仕事の受け口は Notion の『開発環境構築｜CI・GitHub・クラウド』（旧『仕組み｜…』・中原さんが改名）。ほかのボットはここにタスクを入れ、フランキーが保留にせず順に進める：memory/notion-intake-project.md · from: another agent; Automation #353 の流し直しの結果（11:00）
+- 2026-12-03 引き継ぎメモ：memory/handoff-2026-12-03.md（新しいチャットに切り替えたとき、まずこれと Items を読む） · from: another agent
+- 2026-12-03 中原さんの方針：点検はもっと速くできるなら進めてよい。見るものは見ながら、どんどん開発を進めたい · from: another agent
+- 2026-12-03 Mirpet-Project の OAuth『Cloudflare Access』（d4q0）はスタッフ全員のログインの鍵。消さない · from: another agent
+- 2026-12-03 連携の一覧の『Tailor ログイン』（URL に cursor.com）は、Grok Bot が使う Cursor のアカウントのもの。中原さんは Grok Bot をやめる予定なので、使わない形にしてよい（中原さんの決め）
+- 2026-12-03 CI の流し直しは毎回お金がかかる。通らなかったら何度も流し直さず、一度止めて直し方を考える（中原さんの指摘）
+- 2026-12-03 開発を止めている詰まり（PR がぶつかって通らない件など）は、今どうなっているかを必ず中原さんに報告する。中原さんは「あと何分かかるか」を知りたい（中原さんの指摘）
 - 2026-12-02 中原さんはチャットで話すだけ。作業役の許可は自分で通し、頼むのはマージだけ：memory/feedback-no-screen-work-for-owner.md · from: another agent
-- 2026-12-02 引き継ぎメモ：memory/handoff-2026-12-02.md（新しいチャットに切り替えたとき、まずこれと Items を読む） · from: another agent
 - 2026-12-02 仕組みの側の赤が残った PR はマージしない。仕組みを直してから（中原さんの決め。#349 だけ例外でマージ済み） · from: another agent
 - 2026-12-02 Google Cloud の引っ越しは、この先すべてフランキーが受け持つ（中原さんの決め）。画面の作業や決めごとはフランキーのチャットで中原さんに直接聞く。ルフィは料金の話だけ。カルテとマイページの AI は gemini-3.5-flash に替えてよい · from: another agent
 - 2026-12-02 中原さんはフランキーのチャットを毎回は見られない。中原さんの画面での作業が要るときと、大きな段が終わったときは、ルフィに返す（ルフィがまとめて中原さんに伝える） · from: another agent

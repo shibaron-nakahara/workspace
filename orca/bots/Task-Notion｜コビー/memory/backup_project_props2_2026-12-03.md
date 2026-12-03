@@ -1,0 +1,107 @@
+# プロジェクトの表の欄の整理・その2 の控え（2026-12-03）
+
+## 消す前の「優先順位」の値（数字が入っていた行）
+- Tailor：38行
+  - 3｜シフト管理アプリ（shift.tailor-pet.com）｜https://app.notion.com/p/shift-tailor-pet-com-423dca8e61ac81e597c8d407106b51c4
+  - 8｜スタッフ向けマニュアル｜サブからメインへの変更案内｜https://app.notion.com/p/423dca8e61ac815797afc7ceabe0affa
+  - 9｜マイページで2頭目以降を登録｜https://app.notion.com/p/2-423dca8e61ac8169b0c3c535047fefe6
+  - 11｜会議の記録と宿題（全体ミーティング・代表定例）｜https://app.notion.com/p/423dca8e61ac8155a47cfc24458bd05e
+  - 16｜会員入会フォームのWeb化（Soleil／Tailor）｜https://app.notion.com/p/Web-Soleil-Tailor-423dca8e61ac81e7bf5fcbe2785646d5
+  - 17｜現場の案内ページ基盤（iPadで見せる案内）｜https://app.notion.com/p/iPad-423dca8e61ac81278f69d8abe1284404
+  - 20｜Tailor Edu マーケティング戦略（売り方・申込フロー・資料）｜https://app.notion.com/p/Tailor-Edu-423dca8e61ac81939da2dc3ead56278f
+  - 21｜Tailor公式サイト・LP｜https://app.notion.com/p/Tailor-LP-423dca8e61ac8193a696d9ff88f7bf8c
+  - 22｜LINE自動配信（ステップ・予約の連絡・予防・更新）｜https://app.notion.com/p/LINE-423dca8e61ac8114b141d37bc826aa25
+  - 23｜Tailor Edu 記録基盤（インタビュー・トレーニング記録）｜https://app.notion.com/p/Tailor-Edu-423dca8e61ac815ca41acc08f56d6784
+  - 29｜電子カルテ（自社版）｜https://app.notion.com/p/423dca8e61ac81e78878e480e34b3e09
+  - 30｜会員マイページ｜https://app.notion.com/p/423dca8e61ac81dc882cecc61588b456
+  - 31｜Tailorマーケティング・営業戦略｜https://app.notion.com/p/Tailor-423dca8e61ac81e1bff8ea26c294a1eb
+  - 32｜予約と往診の枠（予約の受付・空き枠・往診ルート）｜https://app.notion.com/p/423dca8e61ac81d18f8fcb0f83094c03
+  - 38｜営業資料｜本入会冊子｜https://app.notion.com/p/423dca8e61ac81c8a2d9e3db5b15ed6e
+  - 41｜Edu・Salon スタッフ（外部委託）向けマニュアルと進め方の明文化｜https://app.notion.com/p/Edu-Salon-423dca8e61ac81058014e25b6c5b4487
+  - 43｜お迎え後健診の入口の作り直し｜https://app.notion.com/p/423dca8e61ac81f29c06ca68dbad70bf
+  - 46｜電子カルテ｜過去カルテの確認と直し｜https://app.notion.com/p/423dca8e61ac818ba23dc5372624d2bb
+  - 47｜Tailor Salon 立ち上げ（池田さん提携・出張トリミング）｜https://app.notion.com/p/Tailor-Salon-423dca8e61ac81998ea8cd211828fe52
+  - 50｜LINE アプリ｜https://app.notion.com/p/LINE-42adca8e61ac8142ac85ecf2ad05eb08
+  - 50｜スタッフアプリ（トレーナー・トリマー共通の業務画面）｜https://app.notion.com/p/423dca8e61ac81c1a4f7e775094e6917
+  - 51｜Tailor Edu Kitten（猫のプログラム）｜https://app.notion.com/p/Tailor-Edu-Kitten-423dca8e61ac81ee85f5e2b697091738
+  - 55｜電子カルテ｜予防歴の数え方｜https://app.notion.com/p/423dca8e61ac81649cedff345aa45be9
+  - 56｜ワクチン同意書・問診票フォームシステム｜https://app.notion.com/p/423dca8e61ac817baa00ce1c4cb48a9f
+  - 57｜提携先（ペットショップ・ブリーダー）営業｜https://app.notion.com/p/423dca8e61ac819f8c57e25905c3cf43
+  - 62｜Tailorデザイン管理・テンプレート整備｜https://app.notion.com/p/Tailor-423dca8e61ac81b9a7e3dd1813e6069d
+  - 65｜性格診断サイト（犬・猫）｜Tailor Edu の入口｜https://app.notion.com/p/Tailor-Edu-423dca8e61ac819fb94cd8154f17ce6d
+  - 69｜トレーナー育成プログラム作成｜https://app.notion.com/p/423dca8e61ac81e0ae34e2868f4fe047
+  - 70｜Tailor Diet プログラム開発｜https://app.notion.com/p/Tailor-Diet-423dca8e61ac81d0a3c8fa25375d04f6
+  - 72｜パピーパーティー企画・立ち上げ｜https://app.notion.com/p/423dca8e61ac81f3ba01ce64d5dfd8ea
+  - 74｜在庫と発注の整備｜https://app.notion.com/p/423dca8e61ac815ab596fb5877064c2a
+  - 75｜Tailor Essentials 立ち上げ｜https://app.notion.com/p/Tailor-Essentials-423dca8e61ac810ab328d8fdb718c93d
+  - 76｜Tailor カスタマーサービス｜https://app.notion.com/p/Tailor-423dca8e61ac814094dcf1767a86c4d0
+  - 79｜除菌ボトルラベル作成｜https://app.notion.com/p/423dca8e61ac8142aca2e8e2e8041792
+  - 81｜提携先の営業管理アプリ｜https://app.notion.com/p/42adca8e61ac8199b918f865b8299078
+  - 82｜新しい病院を立ち上げるときの手順と資料の整理｜https://app.notion.com/p/423dca8e61ac81169196ffc6b0e2126a
+  - 85｜Vet Care 現場の運用ルール｜https://app.notion.com/p/Vet-Care-423dca8e61ac8190b536db6cee6cf41d
+  - 88｜Tailor Salon マーケティング戦略（売り方・導線・資料）｜https://app.notion.com/p/Tailor-Salon-423dca8e61ac81d98d3ef9aeb2782159
+- 本部：50行
+  - 1｜みるペットシステム（基盤：再開と作り直し）｜https://app.notion.com/p/4251c4eb396c8121a949c3ca4fe54f7a
+  - 2｜会社アカウントへの切り替え｜https://app.notion.com/p/4251c4eb396c813db283dc7744134f52
+  - 4｜LINEアプリ｜https://app.notion.com/p/LINE-4251c4eb396c81f18002ca6522880f75
+  - 5｜規約・細則の改定（2頭目の決まり・2027/1/1施行）｜https://app.notion.com/p/2-2027-1-1-4251c4eb396c817eb23fe887df9d9c3d
+  - 6｜経理（マネーフォワード会計・月次の締め・請求書）｜https://app.notion.com/p/4251c4eb396c819b81b9c60cc8af85b4
+  - 7｜勤怠（MFクラウド勤怠・打刻・有給・業務委託の方の時間の記録）｜https://app.notion.com/p/MF-4251c4eb396c811aaa9cdf83573d49c3
+  - 10｜全社開発基盤｜https://app.notion.com/p/4251c4eb396c8193862ac50614132067
+  - 12｜経営ダッシュボード（kpi.tailor-pet.com）｜https://app.notion.com/p/kpi-tailor-pet-com-4251c4eb396c81ceaa8fcdace2b528fb
+  - 15｜労務（給与・社会保険・年末調整・マイナンバー・入社手続き）｜https://app.notion.com/p/4251c4eb396c81caaeabeec98acbbbb2
+  - 18｜退会・更新しない方の手続き（スタッフがカルテで迷わず進められる形）｜https://app.notion.com/p/4251c4eb396c8182ba6ee8789f160be2
+  - 19｜全社開発基盤｜セキュリティ｜https://app.notion.com/p/4251c4eb396c814ab555c4d5778cdba7
+  - 25｜全社開発基盤｜準備｜https://app.notion.com/p/4251c4eb396c8110a4ffc7f57d3a3708
+  - 26｜全社開発基盤｜箱づくり｜https://app.notion.com/p/4251c4eb396c81599397c46120ceb4c3
+  - 27｜全社開発基盤｜アプリの引っ越し｜https://app.notion.com/p/4251c4eb396c81e7a64dee3a1b78f056
+  - 28｜お会計の保険を1頭ずつ｜https://app.notion.com/p/1-4251c4eb396c8132a0ded5aadeb052e3
+  - 33｜社内マニュアル（全事業部）｜https://app.notion.com/p/4251c4eb396c81638000c20d94dfc48a
+  - 35｜決済ハブ tailor-payments（Square決済を全事業で1か所に集約）｜https://app.notion.com/p/tailor-payments-Square-1-4251c4eb396c81eca7f3de66bd121cc4
+  - 36｜採用（獣医師・看護師）｜https://app.notion.com/p/4251c4eb396c81868cf0d9a62cea11da
+  - 39｜アカウントと鍵の管理｜https://app.notion.com/p/4251c4eb396c81b5b819c47c752ed1e5
+  - 42｜AIチーム（中原チーム・1スレッド1タスク）｜https://app.notion.com/p/AI-1-1-4251c4eb396c81fd9018f613a369aa48
+  - 45｜全社開発基盤｜夜の守りと workspace｜https://app.notion.com/p/workspace-4251c4eb396c81fc9b1ed6e183bd34e1
+  - 48｜旧 AI用共有ドライブの片づけ｜https://app.notion.com/p/AI-4251c4eb396c81508ea4c5ce5d58b028
+  - 49｜みるペットシステム｜売上集計と振込の自動化｜https://app.notion.com/p/4251c4eb396c819e89a7dbd579f171e3
+  - 53｜みるペット カスタマーサービス（オンライン診療）｜https://app.notion.com/p/4251c4eb396c8162b428e652ee1f540b
+  - 54｜経理｜経費精算｜https://app.notion.com/p/4251c4eb396c81ed99bbc6f836679f84
+  - 58｜EDUWARD Press 連載（クリニックノート「オンライン診療」）｜https://app.notion.com/p/EDUWARD-Press-4251c4eb396c81659d1cc06937a1cba7
+  - 59｜経理オペレーション自動化（受信箱振分け／明細照合／月次フロー）｜https://app.notion.com/p/4251c4eb396c8134a943c443e1f749de
+  - 60｜電子カルテ｜日締めと日報｜https://app.notion.com/p/4251c4eb396c812abe0de2a17bb8e249
+  - 61｜チャネルトーク構築｜https://app.notion.com/p/4251c4eb396c81e1b492c58ea6d61fa2
+  - 63｜みるペットサイトリニューアル（作り直しで公開する新しい mirpet.co.jp）｜https://app.notion.com/p/mirpet-co-jp-4251c4eb396c81b48f61e14b18e6002a
+  - 64｜電子カルテ｜権限の設定｜https://app.notion.com/p/4251c4eb396c81208c6ae03966382dda
+  - 66｜SHIBARONへのブランド販売委託｜https://app.notion.com/p/SHIBARON-4251c4eb396c8105a954fc0c82496759
+  - 67｜みるペット営業戦略｜https://app.notion.com/p/4251c4eb396c81e38443efd024849287
+  - 68｜営業資料リニューアル（02_みるペット → 新デザイン統一版）｜https://app.notion.com/p/02_-4251c4eb396c81d7a25fe4eb7f86d1de
+  - 71｜全社開発基盤｜データベースの記録書｜https://app.notion.com/p/4251c4eb396c81b2a8d2f507768c99f8
+  - 73｜全社開発基盤｜後片づけ｜https://app.notion.com/p/4251c4eb396c81c89796ec6184aea3e9
+  - 78｜オンライン診療の画面の改修（診察画面・カルテの自動作成）｜https://app.notion.com/p/4251c4eb396c81beab4fd1b11fb7e1bb
+  - 80｜リード獲得後のアプローチ（ご連絡・オンライン面談・メールのステップメッセージ）｜https://app.notion.com/p/4251c4eb396c817b9f52ce13e9949619
+  - 81｜提携先の営業管理アプリ（見込み先・提携先・ご紹介の会員・紹介手数料／Supabase）｜https://app.notion.com/p/Supabase-4251c4eb396c819aa4f7cec38c7f9b68
+  - 83｜病院検索（飼い主さまが病院を探す機能）の作り込み｜https://app.notion.com/p/4251c4eb396c81e6b80bebcc65805f67
+  - 84｜リード獲得（FB広告・申込フォーム）｜広告費 月2万円｜https://app.notion.com/p/FB-2-4251c4eb396c81bbbfd6f5441b547823
+  - 86｜パスワード管理（1Password・Google アカウントのパスキー）｜https://app.notion.com/p/1Password-Google-4251c4eb396c816cab86de207dbf3b51
+  - 87｜Notion のプロジェクトとタスクの組み直し｜https://app.notion.com/p/Notion-4251c4eb396c8134bd4cd76ec2851b9d
+  - 89｜みるペットマーケティング戦略｜https://app.notion.com/p/4251c4eb396c81ac8969ea32f9875673
+  - 90｜利用規約の改定をお知らせして確かめてもらう｜https://app.notion.com/p/4251c4eb396c81dc8af3c68c78ea7cd8
+  - 91｜Tailor Edu 申込〜決済〜お客さまの記録の作り直し（Supabase）｜https://app.notion.com/p/Tailor-Edu-Supabase-4251c4eb396c8156acc7cf0818d6c02a
+  - 92｜Mac mini の事務係（Google Chat の依頼を Claude が受けて進める・サポート人員の代わり）｜https://app.notion.com/p/Mac-mini-Google-Chat-Claude-4251c4eb396c81cead09e97eff2b0d77
+  - 93｜Google Chat の通知の整理｜https://app.notion.com/p/Google-Chat-4251c4eb396c8173865acbe3a7c38189
+  - 94｜初期導入病院オンボーディング＆継続支援プログラム｜https://app.notion.com/p/4251c4eb396c81dd8720e6d27530414c
+  - 95｜デザイン管理｜みるペットTM｜https://app.notion.com/p/TM-4251c4eb396c8198ad87f1690abb061a
+- mirpet：1行
+  - 50｜みるペット オンライン診療アプリ｜https://app.notion.com/p/42b79df005dd8150bb37c460f5713423
+
+## 資料の表の側のプロジェクトとのつながり（片方向にする前）
+- Tailor（関連プロジェクト）：1件
+  - Tailor 医療施設の名称体系構想｜42bdca8e-61ac-8197-aacb-d0c74dcf6c59｜→ 42bdca8e-61ac-81bc-9b51-c25e8bbef668
+- 本部（プロジェクト）：11件
+  - 2026-12-03｜浅沼×中原｜議事録｜42b1c4eb-396c-81fd-a6d8-d58007577d5c｜→ 4281c4eb-396c-8163-8c1c-c57c88c39371, 4251c4eb-396c-819b-81b9-c60cc8af85b4
+  - 2026-12-07｜運営部｜開発・運用コストと Mac mini の事務係｜42a1c4eb-396c-811d-b694-dc51261195c2｜→ 42a1c4eb-396c-812b-920b-f7840c2d0e91, 4251c4eb-396c-81ce-ad09-e97eff2b0d77, 4281c4eb-396c-8113-a320-e9ca558c66f2
+  - 2026-11-30｜運営部｜社会保険電子申請・カード手続き・人員体制｜4281c4eb-396c-8159-9c45-f30c23564de1｜→ 4251c4eb-396c-819b-81b9-c60cc8af85b4, 4251c4eb-396c-81ca-aeab-eec98acbbbb2, 4251c4eb-396c-811a-aa9c-df83573d49c3
+  - 【みるペット本部】2026-11-17 新井さん 面談（看護師の役割・勤務）｜4281c4eb-396c-8116-bce7-e86ba15745e3｜→ 4251c4eb-396c-81ca-aeab-eec98acbbbb2
+  - 【みるペット本部】2026-11-26 浅沼先生との打ち合わせ（共有アカウント・パスキー）｜4281c4eb-396c-81b1-a108-d581798ffff0｜→ 4251c4eb-396c-816c-ab86-de207dbf3b51
+  - 【みるペット本部】2026-11-13 原さん 1on1（役割・働き方）｜4281c4eb-396c-81ca-b516-f69c1a514436｜→ 4251c4eb-396c-81ca-aeab-eec98acbbbb2
+- mirpet（プロジェクト）：0件
