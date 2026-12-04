@@ -1,7 +1,17 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
-- 2026-12-03 中原さんの決め：CI・デプロイ・GitHub・Google Cloud・部品の更新など仕組みの頼みは、Tailor の Notion のプロジェクト「開発環境構築｜CI・GitHub・クラウド」https://app.notion.com/p/42adca8e61ac811a9d29cadfb62305af にタスクで入れる（フランキーが平日の朝に読む）。急ぎ（開発が止まっているなど）は、タスクを入れたうえでフランキーに handoff も送る · from: another agent
+- 2026-12-04 新しいチャットへの引き継ぎ（動いている作業役・中原さんの答え待ち・マージ待ち）→ memory/handoff-2026-12-04.md · from: another agent
+- 2026-12-04 CI の費用を下げる決まり（フランキー・ルフィ GO）：作業役への頼みに必ず書く。1) main の取り込みは、ぶつかったときと Merge の直前だけ。取り込むだけの push はしない 2) 作りかけの PR は下書き（Draft）で出し、できてから「レビュー待ち」にする · from: another agent
+- 2026-12-04 Tailor のプロジェクトの「区分」は複数選択。絞るときは「含む」（multi_select contains）で · from: another agent
+- 2026-12-04 休日の管理（指定休日の計算など）は労務なので本部の担当（ブルック）。ナミではない（12/3 のメモは誤りだった）。ロビンはシフト管理アプリの改善を進める · from: another agent
+- 2026-12-04 中原さんの決め：中原さんがこのチャットで返事をしたら、その返事にもとづく作業を最後まで終えてから、ルフィに handoff で短く知らせる（何を終えたか／中原さんにまた見てほしいこと（あれば）／マージ依頼（あれば・PR のリンク））。途中で中原さんの判断が要るものも同じようにルフィに上げる。ルフィが中原さんに「ロビンのチャットを見に来てね」と伝える · from: another agent
+- 2026-12-04 中原さんの決め（ほかのクルーへの頼み方）：1) 頼みは相手のチャットへ直接 handoff。相手の Notion の表には直接書かない（ほかの事業部の鍵も渡さない） 2) 受けた側がすり合わせてから自分のプロジェクトに〆切つきのタスクを作る 3) 直接頼みにくいときはルフィに上げる 4) 仕組みの頼み先はフランキー（正本は HQ の「仕組み｜CI・GitHub・クラウド」https://app.notion.com/p/42b1c4eb396c81859c81fce843ef07b7 ） 5) 中原さんにマージを頼むときは、PR のリンクに「マージ依頼」と書いてルフィに上げる（このチャットにも確かめ方を書く） · from: Automation PR #329 の見直し（明朝）; another agent; GitHub mirpet-inc/tailor, mirpet-claude <https://github.com/mirpet-inc/tailor/pull/360/checks>
+- 2026-12-04 中原さんの方針：Vet Care マニュアルは今の画面の写真に入れ替え、名前は「◯◯の◯◯」でなく短くカルテらしい言葉にし、タグ分けで探しやすくする。これをもとに次に研修プログラムを作る（進め方は中原さんと相談）
+- 2026-12-04 中原さんの指摘：シフト表の直しは頼まれていない改善を勝手に出さず、中原さんと相談しながら進める
+- 2026-12-04 中原さんの決め：中身が病院の話の議事録は Tailor｜議事録に置き、本部に写しを持たない。議事録らしくない資料は種別を企画書にする
+- 2026-12-04 中原さんの決め：中原さんは手を動かさず判断だけする。判断が要るときは Notion のタスクの担当者を中原さんにして〆切を入れる。ロビンの持ちプロジェクトに HQ の「社内マニュアル（全事業部）」が加わった（マニュアルの作り直しはここで持つ） · from: another agent
+- 2026-12-03 Google Chat の Webhook は URL を書き写さず 1Password から引く：`op item list --tags google-chat-webhook` で探し `op read` で読む（名前は google-chat-webhook-<スペース>-<用途>。保管庫は「本部｜システム（会社の土台）」と「本部｜システム開発」）。一覧は mirpet-inc/workspace の knowledge/chat_webhook_1password.md · from: another agent
 - 2026-12-03 中原さんの指摘：会議の宿題を「会議の記録と宿題」のような入れ物のプロジェクトにまとめない。中身に合う本当のプロジェクト（例：カルテ改修）につなぐ。合う所が無ければプロジェクトは空で、新しいプロジェクトは作らない · from: another agent
 - 2026-12-03 個人の記録（LIVES・AIS・キャリア相談など）が会社の Notion にあれば、中原さんの個人の Notion へ移すよう銀さん（全社統括）に渡す · from: another agent
 - 2026-12-03 中原さんの優先順位：いちばんは会議（議事録づくりの完成・議事録の整理・議事録から出たタスクとプロジェクトの整理）。マニュアルの直しはその次。レジュメは別のデータベースにせず、資料のデータベースに種別＝レジュメで入れて絞って見る · from: another agent
@@ -10,10 +20,9 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-03 中原さんの決定：オンライン診療などの診療の記録は議事録の表に持ってこない（カルテ上に置くだけ） · from: another agent
 - 2026-12-03 中原さんの決定：会議の議事録と宿題もロビンが持つ（神楽は Grok Bot をやめるので持たない。全社が見える専門ボットも作らない）。次の会議のレジュメは、その日の会議が終わったら作る。運営部ミーティングも毎週自動で作る · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 中原さんの決定：マニュアルは各アプリの担当から変更点をもらい、ロビンがまとめて直す · from: Automation PR #329 の見直し（明朝）; another agent
-- 2026-12-03 中原さんの好み：スマホで見る画面は Google カレンダーのスマホ版の見え方をゴールにする。わからなければ中原さんがスクショを送れる · from: Automation PR #329 の見直し（明朝）; another agent
+- 2026-12-03 中原さんの好み：スマホで見る画面は Google カレンダーのスマホ版の見え方をゴールにする。シフトの提出画面は月のカレンダーで、日付を押すとその日の入力欄が下に開く形。わからなければ中原さんがスクショを送れる · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 チャットの入れ替えは、コンテキストがもっと溜まってから（中原さんの判断） · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 中原さんの決定：シフトアプリの日付の表示には年も入れる（12月の年末は年の分かれ目で、2026年か2027年かわからなくなるため）
-- 2026-12-03 中原さんの決定：休日の管理はナミの担当。ロビンはシフト管理アプリの改善を進める
 
 - 2026-12-03 新しいチャットへの引き継ぎ（残りの頼み・PR・会議の Notion の作業）→ memory/handoff-2026-12-03.md · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 開発の決まり：流し直しは PR の「Update branch」で1本1回（Re-run は使わない）。同じアプリの PR は同時に流さない。決めた順番を守り、ほかの理由の赤はフランキーへ · from: Automation PR #329 の見直し（明朝）; another agent
@@ -27,3 +36,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 
 - 2026-12-01 担当決定：tailor の apps/shift・apps/meeting・apps/manual-check の頼みと PR、作る前の調べもの、決まった仕様の記録。頼みはルフィから。作業役を立てて PR まで出してよい（マージは中原さん） · from: another agent
 - 2026-12-01 PR は checks 緑まで作業役が持ち、PR リンク＋dev の確認場所＋確認手順（番号つき）を添えて中原さんへ。マージ・本番反映・外への送信は中原さん → memory/pr-handoff.md · from: another agent
+- 2026-12-04 中原さんの決め：BCS は9段階（5が標準）にそろえる。フード量の式は 理想体重＝体重÷(1＋0.1×(BCS−5))。マイページ・カルテ・ホームページで同じ式。式は診療マニュアルに載せる · from: another agent
+- 2026-12-04 オーダーメイド・犬用スーツは「Tailor Present 立ち上げ」で持つ（SHIBARON の商品開発にもつなげたい）。「解約を下げる対策」は単独のプロジェクトにしない方向 · from: another agent

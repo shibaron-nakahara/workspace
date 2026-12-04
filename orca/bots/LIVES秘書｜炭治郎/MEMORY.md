@@ -1,6 +1,9 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-04 lives-vet の PR は `GH_CONFIG_DIR=~/.config/gh-personal gh ...`（個人アカウント shibaron-nakahara）で自分で作る。push は github-personal の SSH。マージは中原さん · from: another agent
+- 2026-12-04 中原さんへの決めごとは1件ずつ、選択肢とおすすめをつけて出す。まとめは Notion の「決めることのページ」（題名→説明→おすすめ→回答を書く灰色の枠）。書かれた回答を読んで反映する · from: another agent
+- 2026-12-04 LIVES の請求書は作成をどんどん進めてよい。送信は中原さん（中原さんが明示したときだけ予約） · from: another agent
 - 2026-12-03 LIVES の決まりは GitHub lives-vet/workspace に PR で入れてためていく（中原さんがマージ）。将来 LIVES で Claude Code を契約したら、そこで自動で動かせるようにするため。LIVES から受けるアプリ開発は lives-vet の中に別のリポジトリを作って進める（中原さんの方針） · from: another agent; Automation みずほ WEB 帳票と電話の確認（12/3 10時）
 - 2026-12-03 LIVES の Notion の形（中原さんの決め）：ハブ「LIVES｜データベース」に元の DB（DB｜LIVESプロジェクト・タスク・資料・マニュアル・月次報告）を置き、毎日開くのはリンクドビューの画面（LIVES｜プロジェクト管理表・タスク管理表・資料管理表・LIVESマニュアル）。議事録は資料 DB の種類＝議事録で1つにまとめる。月次報告は先方向けの画面を別に作る予定
 - 2026-12-03 LIVES のみずほ WEB 帳票では、預金取引明細書が翌月14日ごろにしか出ない（AIS は1か月分ずつまとめて見える）。月ごとにまとめて見えるようにする変更はウェブではできないため、みずほに電話で頼む（中原さんの決め）

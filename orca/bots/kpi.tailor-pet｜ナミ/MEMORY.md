@@ -1,8 +1,11 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
-- 2026-12-03 中原さんの決め：仕事は自分の Notion のプロジェクト（経営ダッシュボード開発）のタスクとして、必ず〆切つきで進める。ほかのクルーへの頼みは相手のプロジェクトに〆切つきのタスクを入れ、急ぎは直接 handoff も。担当外・重なりはルフィへ知らせる（消さない） · from: another agent
-- 2026-12-03 中原さんの決め：仕組みの頼み（CI・デプロイ・GitHub・Google Cloud・部品の更新）は、Notion のプロジェクト「開発環境構築｜CI・GitHub・クラウド」https://app.notion.com/p/42adca8e61ac811a9d29cadfb62305af にタスクとして入れる（フランキーが平日の朝に読む）。急ぎ（開発が止まっている等）はタスクに加えてフランキーへ直接 handoff も送る · from: another agent
+- 2026-12-04 フランキーの決まり（CI の費用・12/1〜4 で84ドル、予算50ドル）：作業役の main の取り込みは、ぶつかったときと Merge の直前だけ。取り込むだけの push はしない。作りかけの PR は Draft で出し、できてから『レビュー待ち』にする。作業役の指示書に必ず書く · from: another agent
+- 2026-12-04 中原さんの決め：中原さんがこのチャットで返事をしたら、その返事にもとづく作業を最後まで終えてから、ルフィへ handoff で短く『何を終えたか／また見てほしいこと（あれば）／マージ依頼（あれば・PR リンク）』を知らせる。途中で判断が要るものも同じくルフィへ · from: another agent
+- 2026-12-04 中原さんの決め（クルーへの頼み方）：頼みは相手のチャットへ直接 handoff。相手の Notion には書かない。受けた側がすり合わせて自分のプロジェクトに〆切つきタスクを作る。頼みにくいときはルフィへ。仕組みはフランキー（正本は HQ の『仕組み｜CI・GitHub・クラウド』）。中原さんへのマージ依頼は PR のリンクに『マージ依頼』と書いてルフィに上げる · from: another agent
+- 2026-12-03 中原さんの決め：自分の仕事は Notion（Tailor）の自分のプロジェクトのタスクとして必ず〆切つきで進める。私のプロジェクトは4つ：経営ダッシュボード開発・予実管理・アニコムの保険請求・獣医師ごとの数字。担当外・重なりはルフィへ（消さない） · from: another agent
+- 2026-12-03 フランキーの決まり：Google Chat の Webhook は URL を書き写さず 1Password から引く（op item list --tags google-chat-webhook で探して op read）。名前は google-chat-webhook-<スペース>-<用途>。説明は mirpet-inc/workspace の knowledge/chat_webhook_1password.md · from: another agent
 - 2026-12-03 中原さんの決め：作業役の許可の画面（Allow Bash? など）は、私が orchestration approve で押してよい（Orca の設定を入れた）。頼んだ作業の範囲なら押す。マージ・本番・本番データに触れるものは押さず中原さんへ · from: another agent
 - 2026-12-03 中原さんの決め：kpi・billing の変更が main にマージされたら、そのたびにロビン（ops.tailor-pet｜ロビン）へ「何が変わったか（画面・操作・言葉）と PR のリンク」を handoff で知らせる（マニュアルの直しのため）。試験・仕組みだけの直しは知らせない · from: another agent
 - 2026-12-03 フランキーの決まり：tailor #354 が main に入るまで、同じアプリの PR は同時に流さない（前の checks が終わってから次）。流し直しは Actions の Re-run ではなく main の取り込み（Update branch）で1本1回 · from: another agent
