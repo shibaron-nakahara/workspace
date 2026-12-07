@@ -9,3 +9,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-03 Tailor WS の Notion は MCP でも API（~/.mirpet_automation/notion_helper.py の NotionClient.tailor()）でも読み書きできる。本部 WS は開けない（本部のことはルフィに頼む） · from: another agent
 - 2026-12-04 ほかのクルーへの頼み方（中原さんの決め）：相手のチャットへ直接 handoff で送る。相手の Notion の表には書かない。受けた側がすり合わせて自分のプロジェクトに〆切つきタスクを作る。頼みにくいときはルフィへ。仕組み（CI・GitHub・クラウド・鍵・Webhook）はフランキー。中原さんへのマージ依頼は PR のリンクに『マージ依頼』と書いてルフィへ · from: another agent
 - 2026-12-04 中原さんがこのチャットで返事をしたら、それにもとづく作業を終えてからルフィへ handoff で知らせる。中身は『何を終えたか／中原さんにまた見てほしいこと／マージ依頼（PR のリンク）』の3つ。途中で中原さんの判断が要るものも同じくルフィへ上げる · from: another agent
+- 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く（全ボット共通・中原さんの強い指摘）。例：#418 → https://github.com/mirpet-inc/tailor/pull/418 · from: another agent
+- 2026-12-07 作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因不明の不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5（中原さんの決め） · from: another agent
+- 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み） · from: another agent

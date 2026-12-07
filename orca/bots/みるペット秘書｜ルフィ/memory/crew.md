@@ -6,3 +6,7 @@
 - 2026-12-01 関連会社のボットは「1社1体」から始め、頼みが増えたら分ける（大地さん OK）。キャラは会社ごとに作品を分けたい（Grok Bot＝銀魂、Orca のみるペット＝ワンピース） · from: another agent
 - 2026-12-01 関連会社の作品（大地さん）：LIVES＝鬼滅の刃（炭治郎）、AIS＝呪術廻戦（五条）、SHIBARON＝ヒロアカ（デク）、ケアカンパニー＝葬送のフリーレン（フリーレン）、Ceed＝怪獣8号（カフカ）。1社1体 · from: another agent
 - 2026-12-02 ウソップ＝Tailor Life Care（エデュ・サロン）の担当 life.tailor-pet｜ウソップ（大地さん）。増えたらエデュとサロンに分ける。Google 接続済み：AIS（nakahara@ais-vet.co.jp・ais-automation-516500）、SHIBARON（d.nakahara@shibaron.com・shibaron-automation・鍵『Orca（中原のMac）SHIBARON』）、LIVES 社団（t.saito@lives.or.jp・lives-automation・鍵『Orca（中原のMac）LIVES社団』）、LIVES 株式会社（t.saito@lives-v.co.jp・lives-kk-automation・鍵『Orca（中原のMac）LIVES株式会社』）、Ceed（ceedboardgames@gmail.com・ceed-automation-516506・外部で公開・鍵『Orca（中原のMac）Ceed』）。残りはケアカンパニー（アドレスなし） · from: another agent
+- 2026-12-03 新しいクルー：marketing.tailor｜ハンコック（Tailor の Vet Care・Life Care の売り方と Life Care の新サービスの立ち上げ）、partner.tailor｜ロー（Partner Care の提携先営業と営業管理アプリ）、marketing.mirpet｜サボ（オンライン診療の病院向けの売り方）。どれもアプリは作らず、各アプリの係に頼む
+- 2026-12-04 ハンコック＝Tailor 全体（主に Vet Care）の売り方・資料・デザイン・SNS・ブランド表記。lifecare｜ヤマト＝その中の Life Care（Edu・Salon の企画・マーケ・営業資料・トレーナー育成、Essentials、Sitter・Stay・Diet・プレゼントなど新サービスの立ち上げと売り方）。重ならないように（大地さん） · from: another agent
+- 2026-12-04 ゾロはまず「みるペットのアプリ開発」を大きく持ち、売上集計などはその中に入る。自社ヘルプ・お問い合わせは CS として別のプロジェクトでよい（大地さん）
+- 2026-12-04 EDUWARD Press 連載は浅沼先生の担当で、担当ボットは付けない（大地さん） · from: another agent

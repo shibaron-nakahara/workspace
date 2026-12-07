@@ -1,7 +1,10 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
-- 2026-12-04 新しいチャットへの引き継ぎ（動いている作業役・中原さんの答え待ち・マージ待ち）→ memory/handoff-2026-12-04.md · from: another agent
+- 2026-12-07 中原さんの決め（ルフィから）：作業役は基本 Sonnet（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5 · from: another agent
+- 2026-12-07 中原さんの決め（ルフィから）：ルフィの見回り（平日 9・12・15・18時）で「ホームのチャットを新しくする」と届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼みとして扱う）。ルフィへの「見に来てね」「マージ依頼」の知らせはリンク付きで続ける · from: another agent
+- 2026-12-07 中原さんの強い指摘（全ボット共通・ルフィから）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く。リンクが無いと中原さんは何もできない · from: another agent
+- 2026-12-07 中原さんの決め：議事録の参加者は「参加者（選択）」だけで書く（自由記述の「参加者」は無くす）。相手がわからないときは「相手未確認」を選び、中原さんがあとで直す。運営部ミーティングの議事録は本部（HQ）の資料に置く
 - 2026-12-04 CI の費用を下げる決まり（フランキー・ルフィ GO）：作業役への頼みに必ず書く。1) main の取り込みは、ぶつかったときと Merge の直前だけ。取り込むだけの push はしない 2) 作りかけの PR は下書き（Draft）で出し、できてから「レビュー待ち」にする · from: another agent
 - 2026-12-04 Tailor のプロジェクトの「区分」は複数選択。絞るときは「含む」（multi_select contains）で · from: another agent
 - 2026-12-04 休日の管理（指定休日の計算など）は労務なので本部の担当（ブルック）。ナミではない（12/3 のメモは誤りだった）。ロビンはシフト管理アプリの改善を進める · from: another agent
@@ -38,3 +41,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 PR は checks 緑まで作業役が持ち、PR リンク＋dev の確認場所＋確認手順（番号つき）を添えて中原さんへ。マージ・本番反映・外への送信は中原さん → memory/pr-handoff.md · from: another agent
 - 2026-12-04 中原さんの決め：BCS は9段階（5が標準）にそろえる。フード量の式は 理想体重＝体重÷(1＋0.1×(BCS−5))。マイページ・カルテ・ホームページで同じ式。式は診療マニュアルに載せる · from: another agent
 - 2026-12-04 オーダーメイド・犬用スーツは「Tailor Present 立ち上げ」で持つ（SHIBARON の商品開発にもつなげたい）。「解約を下げる対策」は単独のプロジェクトにしない方向 · from: another agent
+- 2026-12-06 中原さんの決め：Google の許可（OAuth）はみるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る。`orca google client export` の入口（最後に入れた1社のアプリ・12/6 は Ceed の「Orca Ceed」）をみるペットに使わない。確かめ方は `orca google status --json` の accounts[].app.projectId。許可の画面に別のアプリ名が出たらその場で止めて中原さんに知らせる。作業役の spec に必ず書く · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara; GitHub mirpet-inc/tailor, mirpet-claude; Automation 会員さまの声の Chat 設定が本番に入ったか; Automation 澤谷先生への文をルフィに上げる〆
+- 2026-12-07 新しいチャットへの引き継ぎ（動いている作業役・答え待ち・ほかの担当の知らせ待ち・作成中のマニュアル）。最初に中原さんとマージ待ちと業務を整理する → memory/handoff-2026-12-07.md · from: another agent

@@ -1,6 +1,9 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 中原さんの決め（ルフィ経由）：作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5。 · from: another agent
+- 2026-12-07 中原さんの決め（ルフィ経由）：ルフィから「ホームのチャットを新しくする」が届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する。ルフィへの「見に来てね」「マージ依頼」の知らせ（リンク付き）は今までどおり続ける。 · from: another agent
+- 2026-12-07 中原さん（ルフィ経由・全ボット共通）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。番号だけは不可。 · from: another agent
 - 2026-12-04 中原さん：請求書の単価表で品目を1つずつ分けて並べる見せ方は好まない（AIっぽく見づらい）。違う見せ方にする。
 - 2026-12-04 中原さん：マージなどがある程度片付いた区切りで、コンテキストを刷新するためにチャットを乗り換える方針。
 - 2026-12-03 中原さん：業務委託の請求書では源泉徴収を引かない。本人が「提出する」ボタンを押して提出すれば OK で、本人へのメールは控えだけでよい。
@@ -12,7 +15,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-02 中原さん：業務委託の請求書は life に置く。対象はトレーナー（のちにトリマー）。獣医師・看護師は life に入れない（やるならシフト管理アプリ側）。病院向けとトレーナー向けは分ける。life では今後トレーナーのシフト管理もする予定。 · from: another agent
 - 2026-12-02 中原さん：開発はどんどん進めてよい。裏で ultracode を使ってもよいが、進み具合はこのチャットで見えるように。 · from: another agent
 - 2026-12-02 中原さん：life は全員スマホで見る前提。パソコンはほかのアプリと同じ左サイドバー、スマホはマイページのようなハンバーガーメニュー。担当の子には飼い主さまの名字（姓だけ）を付けて出す。
-- 2026-12-03 引き継ぎ：進めている開発と残りは memory/handoff-2026-12-03.md（新しいチャットで最初に読む）。 · from: another agent; Automation PR #332 の E2E の流し直しの結果; Automation PR #332 の E2E の流し直しの結果（2回目）
 - 2026-12-03 中原さん：CI が混むので、PR の流し直しは main を1回取り込んで1本1回まで。順番は LINE → カルテ #330・マイページ #325 → 各係。 · from: another agent; Automation PR #332 の E2E の流し直しの結果; Automation PR #332 の E2E の流し直しの結果（2回目）
 - 2026-12-03 CI の決まり：Actions の Re-run は使わず、main の取り込み（Update branch）で流し直す。同じアプリの PR は同時に流さない（1本の checks が終わってから次）。 · from: another agent
 - 2026-12-03 中原さん：画面の言葉は体言止め・漢字の名詞で短く（例「名簿管理」。「名簿の管理」は不可）。
@@ -26,3 +28,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-04 中原さんの決め：中原さんがこのチャットで返事をしたら、その作業を終えてからルフィに handoff で「何を終えたか／中原さんにまた見てほしいこと／マージ依頼（PR リンク）」の3つを短く知らせる。途中で判断が要るものもルフィに上げる。 · from: another agent
 - 2026-12-04 中原さんの決め：Edu は記録より申込（申込・決済・売り方・冊子）を先に進める。 · from: another agent
 - 2026-12-04 CI の費用の決まり：main の取り込みは、ぶつかったときと Merge の直前だけ（取り込むだけの push はしない）。作りかけの PR は Draft で出し、できてから「レビュー待ち」にする。作業役の指示に必ず入れる。 · from: another agent
+- 2026-12-06 中原さんの決め：Google の許可（OAuth）はみるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る。orca google client export の入口は使わない（ほかの会社のアプリになることがある）。確かめは orca google status --json の accounts[].app.projectId。許可の画面に別のアプリ名（Orca Ceed など）が出たら止めて中原さんに知らせる。作業役の spec に必ず書く。 · from: another agent; Automation PR #332 の E2E の流し直しの結果; Automation PR #332 の E2E の流し直しの結果（2回目）; GitHub mirpet-inc/tailor, mirpet-claude; GitHub mirpet-inc/tailor, Mirpet-nakahara
+- 2026-12-07 引き継ぎ：進めている開発と残りは memory/handoff-2026-12-07.md（新しいチャットで最初に読む）。 · from: Automation #335 のマージ

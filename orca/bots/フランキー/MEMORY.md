@@ -1,6 +1,11 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 作業役は基本 Sonnet（worker-start に --model claude-sonnet-5-5）。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5（中原さんの決め・ルフィ経由） · from: another agent
+- 2026-12-07 ホームのチャットが長くなったら新しくする：ルフィの見回り（平日 9・12・15・18時）で「ホームのチャットを新しくする」と届いたら、引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と足してから、ホームのチャットで orca bot new-chat（中原さんの頼み・ルフィ経由） · from: another agent
+- 2026-12-07 中原さんに「マージ待ち」「マージ依頼」と書くときは、どの PR でも必ず PR のリンク（https://github.com/...）を一緒に書く。リンクが無いと中原さんは何もできない（中原さんの強い指摘・全ボット共通・ルフィ経由） · from: another agent
+- 2026-12-07 引き継ぎメモ：memory/handoff-2026-12-07.md（新しいチャットでは、まずこれと Items を読み、中原さんの頼み『全体の整理と、中原さん待ちで止まっているものの一覧』から始める） · from: another agent
+- 2026-12-06 Google の許可（OAuth）は、みるペットの Google Cloud のアプリ（mirpet-manual-automation）だけで取る。`orca google client export` の入口は別の会社のアプリになり得るので使わない。許可の画面に別のアプリ名（Orca Ceed など）が出たら止めて中原さんに知らせる。作業役の spec に必ず書く（中原さんの決め・ルフィ経由） · from: another agent; Automation #353 の流し直しの結果（11:00）; Automation PR #379 の流し直しの結果; Automation Google Cloud の古い部屋の AI 呼び出し0の確認（12/4 11:00）; Automation AI の呼び出しが東京だけになったかの確認（12/4 11:30）; Automation GitHub が直っ
 - 2026-12-04 CI の費用を下げる作業役の決まり（ルフィ GO）：main の取り込みはぶつかったときと Merge の直前だけ（取り込むだけの push はしない）。作りかけの PR は Draft で出し、できてから『レビュー待ち』にする。作業役の仕様に必ず書く · from: another agent
 - 2026-12-04 中原さんはルフィのチャットしか見ない。準備ができたもの（マージ依頼・判断のお願い・報告）は全部ルフィに上げる。中原さんがフランキーのチャットで返事をしたら、その返事にもとづく作業を最後まで終えてから、ルフィに handoff で短く3つ『何を終えたか／中原さんにまた見てほしいこと／マージ依頼（PR のリンク）』を知らせる。途中で判断が要るものもルフィへ（中原さんの決め） · from: another agent; Automation CI のむだの見張り（平日 10・13・16時）
 - 2026-12-04 頼み方の決め（中原さん）：クルーへは相手のチャットへ直接 handoff（相手の Notion に書かない・HQ の鍵を渡さない）。受けたら自分のプロジェクトにタスク。中原さんへのマージは『マージ依頼』と書いてルフィに上げる：memory/crew-request-rules.md · from: another agent; Automation #353 の流し直しの結果（11:00）

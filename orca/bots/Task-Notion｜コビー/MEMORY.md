@@ -1,6 +1,10 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合、DB や仕組みにまたがる大きな直し、Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5（中原さんの決め）。 · from: another agent
+- 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。 · from: another agent
+- 2026-12-07 メモ（MEMORY.md）や知識の一覧は短くしない・情報を落とさない（中原さんの決め）。読みやすく並べ直すのはよい。 · from: another agent
+- 2026-12-07 中原さんにマージを頼む・マージ待ちと書くときは、どの PR でも必ず PR のリンクを添える（リンクが無いと中原さんは何もできない。全ボット共通・中原さんが何度も指摘）。 · from: another agent
 - 2026-12-06 「DB｜ダッシュボード」のページ（https://app.notion.com/p/DB-3c6dca8e61ac80689e5dc73b69cf39fb）には DB だけを置く。DB 以外のページが残っていたら整理して、それぞれ正しい置き場へ移す（中原さんの指摘）。浅沼さん×中原さんのミーティングの記録は本部（corp の HQ）に置く。
 - 2026-12-06 プロジェクトの部門（会社/事業区分）は、2つの部門にまたがるものには両方を付ける。決済ハブは Vet Care。プロジェクトには担当ボットを必ず付ける（中原さんの決め）。
 - 2026-12-06 中原さんの進み具合の表示は「中原進捗状況」という名前にする。Tailor の表には Tailor のプロジェクトだけを出す。本部の Notion にあるプロジェクトは、本部と mirpet の両方にも同じ表示を作る。進捗率はバー表示のままでよい（中原さんの決め）。
@@ -17,7 +21,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-02 中原さんの音声入力で「Muse」と聞こえるのは、クリニック（clinic@）の AI アシスタント「モカ」のことらしい。モカは新井さんなどスタッフの依頼で Notion に書き、clinic@ から中原さんにメールで知らせる（例：12/1 コンシェルジュLINE文面3・6・9ヶ月）。 · from: another agent
 - 2026-12-02 中原さんがこのチャットで人に頼む話は、断りがなければみるペット（Tailor）の話として扱う。研修まわりは新しいプロジェクトを作らず、Tailor の「入職後研修」の中（グループ欄）に入れる。
 - 2026-12-02 中原さんの決めた分担：みるペット全体の総括と毎朝9:00・毎晩21:00の進捗確認はルフィ。開発のタスクは各担当ボットが開発スケジュール（https://app.notion.com/p/42adca8e61ac810a8d80d22c30f08e31）を更新。開発以外のタスク（Tailor｜タスク管理表）はコビーの担当。ルフィから渡された開発以外の頼みは、タスク管理表に入れて担当と〆切を付ける。 · from: another agent
-- 2026-12-03 新しいチャットへ切り替えた。残りの作業と返事先は memory/handoff_2026-12-03.md（最初に読む）。 · from: another agent
 - 2026-12-03 中原さんの Notion の作り（各WS共通）：元の表は「DB｜ダッシュボード」ページに置き、名前は短く「DB｜<WS名>プロジェクト／タスク／資料」。ダッシュボードはいじらない。ふだん使うのは表ごとに1ページ「◯◯｜プロジェクト管理表」「◯◯｜タスク管理表」「◯◯｜資料」で、中身はリンクドビュー。1ページに表を混ぜない。 · from: another agent
 - 2026-12-03 中原さんの Notion のダッシュボードページ（◯◯｜プロジェクト管理表・タスク管理表・資料・マニュアル）は、開いてすぐ表が見える形。説明や「ほかのページ」のリンクは一番上に置かず、一番下のトグルに畳むか、なくす。中原さんが画面で変えたページ名は戻さない。 · from: another agent
 - 2026-12-03 Tailor の部門の分け方（中原さん）：Vet Care＝病院の業務だけ。Life Care＝病院の業務以外すべて（Tailor Edu・Tailor Salon・Tailor Sitter・ライブス／Tailor Direct Access など）。Partner Care＝提携店まわり。はっきりしないものは中原さんに聞く。 · from: another agent
@@ -34,3 +37,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-04 ほかのクルーへの頼み方（中原さんの決め）：1) 相手のチャットへ直接 handoff で送る。相手の Notion の表には直接書かない（ほかの事業部の鍵も渡さない）。2) 受けた側がすり合わせてから自分のプロジェクトに〆切つきのタスクを作る。3) 直接頼みにくいときはルフィに上げる。4) 仕組みの頼みはフランキーへ（正本は本部の『仕組み｜CI・GitHub・クラウド』 https://app.notion.com/p/42b1c4eb396c81859c81fce843ef07b7）。5) 中原さんにマージを頼むときは、PR のリンクに「マージ依頼」と書いてルフィに上げる。 · from: another agent
 - 2026-12-04 中原さんの決め：中原さんの返事にもとづく作業を最後まで終えたら、ルフィに handoff で短く知らせる（何を終えたか／中原さんにまた見てほしいこと／マージ依頼と PR のリンク）。途中で中原さんの判断が要るものも同じようにルフィに上げる。ルフィが中原さんにコビーのチャットを見に来るよう伝える。 · from: another agent; Automation 毎朝の Notion のタスクの見回り
 - 2026-12-04 Chrome の Notion：Browser 3 は corp@ と info@（本部・mirpet）だけで clinic@（Tailor）は入っていない。Browser 1〜4 のどれでも Tailor は開けなかった（Browser 5 は未確認）。Tailor の画面の作業は中原さんに頼むか、clinic@ を入れてもらう。 · from: another agent
+- 2026-12-06 Google の許可（OAuth）は、みるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る（中原さんの決め）。`orca google client export` の入口は最後に入れた別の会社のアプリ（12/6 時点は Ceed の「Orca Ceed」）になるので、みるペットには使わない。確かめるときは `orca google status --json` の accounts[].app.projectId。許可の画面に mirpet-manual-automation 以外のアプリ名が出たら止めて中原さんに知らせる。作業役を立てるときは spec にこの決めを書く。 · from: another agent; Automation 毎朝の Notion のタスクの見回り; Automation 12/4 Vet Care ミーティングのあとの Notion の片づけ
+- 2026-12-07 新しいチャットへ切り替えた。残りの作業と答え待ちは memory/handoff_2026-12-07.md（最初に読む）。

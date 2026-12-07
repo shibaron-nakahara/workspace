@@ -1,7 +1,12 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 SHIBARON の Notion は、プライベートの直下にダッシュボードを置き、データベースをそこに集める。使っていないページも整理する。プロジェクト管理表には SHIBARON が受けている仕事だけを載せる（みるペットの分も SHIBARON として受けた仕事として載せる。ハンドメイドと森久居建材も SHIBARON の分）。「水取れ」は専用のワークスペースに移す（中原さんの決め。音声入力のため、名前は聞き取ったとおりに書いている）
 
+- 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/.../pull/n）を一緒に書く。リンクが無いと中原さんは何もできない（中原さんの強い指摘・全ボット共通） · from: another agent
+- 2026-12-06 Google の許可（OAuth）は SHIBARON のアプリ（shibaron-automation）だけで取る。`orca google client export` の入口は他社のアプリのことがあるので使わない。他社のアプリ名が出たら止めて中原さんへ。作業役の spec にも必ず書く（詳しくは memory/google-oauth.md） · from: another agent
+- 2026-12-06 SHIBARON のブランド名は「Renetoile｜ルネトワール」。事業部はコンサルティング部門とブランド部門の2つ（＋会社運営） · from: another agent
+- 2026-12-06 SHIBARON の Notion は、みるペットの形にそろえず SHIBARON 用（事業部ごと・取引先ごと・契約金額）にする。他社の分は契約と請求だけ持つ（中原さんの決め） · from: another agent
 - 2026-12-06 デクは SHIBARON のことだけ進める。Ceed・ケアカンパニー・LIVES・AIS など他社の作業や Notion は管理しない（Ceed はカフカ、ケアカンパニーはフリーレン、全体は銀さんが統括）。越えると越権（中原さんの決め） · from: another agent
 - 2026-12-04 shibaron/workspace への PR は `GH_CONFIG_DIR=~/.config/gh-personal gh ...` で作れる（中原さんの個人の GitHub 設定） · from: another agent
 - 2026-12-02 Claude in Chrome を使うときは、最初に select_browser で deviceId c36b3355-2ddd-42a0-8d11-ec30c06039f6 を選ぶ。これが SHIBARON（d.nakahara@shibaron.com）の Chrome。一覧では Browser 1〜3 と出て名前では見分けられない（中原さんの決め） · from: another agent

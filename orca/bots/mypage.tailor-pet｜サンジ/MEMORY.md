@@ -1,6 +1,11 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 中原さんの決め（ルフィ経由・作業役のモデル）：worker-start には基本 --model claude-sonnet-5-5 を付ける。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5 · from: another agent
+- 2026-12-07 中原さんの決め（ルフィ経由・長いチャット）：ルフィから「ホームのチャットを新しくする」が届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。ルフィへの「見に来てね」「マージ依頼」（リンク付き）は今までどおり · from: another agent
+- 2026-12-07 中原さんの決め（ルフィ経由・全ボット共通・何度も指摘あり）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。番号だけは NG · from: another agent
+- 2026-12-07 新しいチャットへの引き継ぎメモ：memory/handoff-2026-12-07.md（動いている PR・判断待ち・待っているもの）。新しいチャットでは最初に、残っているもの・やり忘れ・確かめ忘れを洗い出して中原さんに伝える（中原さんの頼み） · from: another agent
+- 2026-12-06 中原さんの決め（ルフィ経由・Google の許可）：Google の許可（OAuth）は、みるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る。`orca google client export` の入口（最後に入れた1社のアプリ・12/6 は Ceed の「Orca Ceed」）をみるペットに使わない。わからなければ `orca google status --json` の accounts[].app.projectId で確かめる。許可の画面に別のアプリ名が出たらその場で止めて中原さんに知らせる。作業役の spec に必ず書く · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara <https://github.com/mirpet-inc/tailor/pull/380>
 - 2026-12-06 中原さんの希望（オンラインショップ）：マイページの「オンラインショップ」を押すと、まずお店の一覧のページが出て、アスコだけでなくロイカナなど各サイトを選んで飛べる形にする（それぞれ何が買えるかの説明つき）。作り方は LP 担当と進めてよい
 - 2026-12-06 中原さんの決め（LINE の友達追加）：QR を撮らずに公式 LINE を直接友達追加した方は、再取得の対象から外す。見込み客に当日送る1通の文面は、中原さんに見せて判断してもらう
 - 2026-12-04 中原さんの決定（年会員の自動更新）：自動更新（返事が無ければ更新とみなし、預かったカードでいただく）は 2026年9月以降に申し込んだ方（新しい規約）だけ。それより前の方はまだしない。カードが無い方は、来院時に Square の端末で払っていただいたときのカードを会員に結びつけて置く。LINE でのカード登録のお願いは更新のときだけ、理由をきちんと説明する。期限の日までにいただければよく、いただけなければ一時停止 · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認 <https://github.com/mirpet-inc/tailor/pull/380>
@@ -42,4 +47,3 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-01 中原さんの決定：PR の確かめにウソップ（qa）は通さない。GitHub の自動の確認（E2E）が緑なら十分で、ウソップは二度手間。報告にスクショは付けず、結果だけ文字で（求められたときだけ写真）。memory/pr-handoff.md · from: another agent
 - 2026-12-01 中原さんの PR の渡し方（ルフィ経由）：作業役が checks 緑まで持つ → 緑になったら中原さんに「PR のリンク」「dev で開く場所のリンク」「何を押して何が見えれば OK か（番号つき・短く）」を渡す → 中原さんが dev で確かめて main にマージ。マージ・本番・外への送信は中原さん。詳しくは memory/pr-handoff.md · from: another agent
 - 2026-12-02 開発スケジュール：Notion の「Tailor｜プロジェクト管理表」の『マイページ（会員・申込）の開発』（https://app.notion.com/p/42adca8e61ac81d5ba96f7e0a487449e）が私の開発プロジェクト。タスクは「Tailor｜タスク管理表」に1開発1タスク。PR を出したら進行中、main に入ったら完了と完了日。日付がずれたら直す。新しい開発を始めたらタスクを足す · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
-- 2026-12-02 新しいチャットへの引き継ぎメモ：memory/handoff-2026-12-02.md（中原さんとの進め方・動いている PR・返事待ち・決まったこと） · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認

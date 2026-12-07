@@ -2,6 +2,11 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
 
+- 2026-12-07 作業役は基本 Sonnet（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因不明の不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5（中原さんの決め） · from: another agent
+- 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み） · from: another agent
+
+- 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く（全ボット共通・中原さんの強い指摘）。リンクが無いと中原さんは何もできない · from: another agent
+
 - 2026-12-04 中原さんの許可：自分のプロジェクトの Notion のタスク・〆切の整理は、確認なしで進めてよい（「進めてもらって問題ない」） · from: another agent
 
 - 2026-12-04 中原さんがこのチャットで返事をしたら、その返事にもとづく作業を最後まで終えてから、ルフィに handoff で知らせる（中原さんの決め）。中身は短く3つ：何を終えたか／中原さんにまた見てほしいこと（あれば）／マージ依頼（あれば・PR のリンク）。途中で中原さんの判断が要るものも同じくルフィへ · from: another agent

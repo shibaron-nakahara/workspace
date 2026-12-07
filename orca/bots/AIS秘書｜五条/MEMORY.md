@@ -1,6 +1,10 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/ais-vet/workspace/pull/<番号>）を一緒に書く。リンクが無いと中原さんは何もできない（中原さんの強い指摘・全ボット共通） · from: another agent; Automation 明日の朝の始まりの一覧（AIS）; Automation 11月分請求書の送信を確かめる（12/7 9:30）
+- 2026-12-07 LIVES×AIS の業務委託契約書は 12/1 付けで締結済み。契約書は新しい Google ドライブ（@ais-vet.co.jp）のフォルダに置いてある（中原さん）
+- 2026-12-06 Google の許可（OAuth）は AIS の Google Cloud のアプリ（ais-automation-516500）だけで取る。`orca google client export` の入口は最後に入れた他社のアプリになるので使わない。許可の画面に他社のアプリ名が出たらその場で止めて中原さんに知らせる。作業役の spec にも必ず書く（中原さんの決め・全 Bot 共通） · from: another agent
+- 2026-12-06 栗原先生の方針（12/5 LINE）：1月の読影の分（2月の請求）から、SAC の分だけ LIVES が SAC に請求書を出し、SAC は LIVES に振込で払う（口座振替ではない）。ほかの22病院は今までどおり AIS から。LIVES にお金を入れるための形。12月の読影の分（1月の請求）までは SAC も AIS から。口座振替の仕組みは消さずに置く（中原さん） · from: another agent; Automation 明日の朝の始まりの一覧（AIS）
 - 2026-12-06 OASIS の YouTube チャンネルは、最終的には Google Workspace の中に移したい。同じドメインの人がそれぞれ自分のアカウントでログインして管理できる「会社の YouTube」の形が中原さんの一番の希望（中原さん）
 - 2026-12-06 請求書 PDF を作り直したときは、間違いを招かないように、古い（間違っている）版は残さずに消す（中原さんの指摘）
 - 2026-12-04 AIS の Notion は LIVES と同じ形にする：「AISデータベース」というハブページに全部のデータベースを置き、プロジェクト・タスクはリンクドビューで扱ってダッシュボードにする。表紙・余白はなくし、よく使うものはお気に入りに置く。Claude in Chrome でも API でもよい（中原さんの決め）
@@ -20,6 +24,5 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-02 Claude in Chrome を使うときは、最初に select_browser で deviceId a6655840-41bf-4768-a7b7-203193aac6fb（AIS＝nakahara@ais-vet.co.jp の Chrome）を選ぶ。一覧では Browser 1〜3 と出て名前では見分けられない（中原さんの決め） · from: another agent
 - 2026-12-03 みずほ WEB 帳票は 第4期＞<対象月>＞05｜取引明細 に「<YYMM>_みずほ（AIS）_預金取引明細表.pdf」などの名前で置く（memory/ais-billing.md） · from: another agent
 - 2026-12-03 集金NET の会員は、使わなくなっても消さずに「停止」で残す（中原さんの決め）
-- 2026-12-04 栗原先生の方針：1月の読影の分（2月に請求する分）から、請求書は LIVES から出す（数年はその形）。口座振替はいずれ戻すので今の仕組みは消さずに置く。12月の読影の分（1月の請求）は今までどおり AIS から（中原さん経由） · from: another agent
 - 2026-12-04 AIS で中原さんが決めること・手を動かすことは、まとめずに1件ずつ「何を・おすすめ・開く URL」の形で出す（中原さん） · from: another agent
 - 2026-12-04 中原さんへの決めごとは、AIS の Notion の1枚のページ「AIS｜決めること」に集める（1件ずつ □題名→今→おすすめ→回答の灰色の枠）。答えが書かれたら読んで反映する（中原さん・銀さん経由） · from: another agent

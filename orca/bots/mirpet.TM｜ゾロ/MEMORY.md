@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-06 Google の許可（OAuth）は、みるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る（中原さんの決め・ルフィ経由）。`orca google client export` の入口は最後に入れた別の会社のアプリ（12/6 は Ceed の「Orca Ceed」）になるので使わない。アプリは `orca google status --json` の accounts[].app.projectId で確かめる。許可の画面に別のアプリ名が出たら止めて中原さんに知らせる。ワーカーの spec にも必ず書く · from: another agent; GitHub mirpet-inc/mirpet-app, Mirpet-nakahara <https://github.com/mirpet-inc/mirpet-app/pull/119>
 - 2026-12-06 みるペットの Notion（info@）に、担当ボット別のダッシュボードを置く方針（中原さん）。プロジェクト3つの形で進めることも中原さんが了承した
 - 2026-12-04 CI の費用を下げる決まり（フランキー・ルフィ GO。12/1〜4 で84ドル・予算50ドル）：ワーカーの spec に必ず書く。1) main の取り込みは、ぶつかったときと Merge の直前だけ（取り込むだけの push はしない） 2) 作りかけの PR は下書き（Draft）で出し、できてから「レビュー待ち」にする · from: another agent; Automation マージ準備の見回り（#86 のあと）; Automation マージ準備の見回り（2回目）; Automation マージ準備の見回り（3回目）; Automation 本番への反映の見回り（#99）; Automation 本番への反映の見回り（#99・2回目）; GitHub mirpet-inc/mirpet-app, mirpet-cla <https://github.com/mirpet-inc/mirpet-app/pull/115/checks>
 - 2026-12-04 中原さんがこのチャットで返事をしたら、その返事にもとづく作業を最後まで終えてから、ルフィに handoff で短く知らせる：何を終えたか／中原さんにまた見てほしいこと（あれば）／マージ依頼（あれば・PR のリンク）。途中で中原さんの判断が要るものも同じくルフィに上げる（ルフィが中原さんにチャットを見に来るよう伝える・中原さんの決め） · from: another agent; Automation マージ準備の見回り（#86 のあと）; Automation マージ準備の見回り（2回目）; Automation マージ準備の見回り（3回目）; Automation 本番への反映の見回り（#99）; Automation 本番への反映の見回り（#99・2回目）; GitHub mirpet-inc/mirpet-app, mirpet-cla <https://github.com/mirpet-inc/mirpet-app/pull/115/checks>
