@@ -1,6 +1,10 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-08 LINE自動配信の Notion プロジェクトでは「担当が空＝ジンベエの分」（タスクの表の「ジンベエ」タブ＝担当が空で未完了）。仕組みづくり16件（誕生日の LINE・1年間の連絡の漏れ防ぎ・受付完了の二重防ぎ・お薬の期限のお知らせ など）はジンベエの分。中原さんの分は決めることだけ（回ごとの目的・最初の1通・流れ・お礼の送り方・レクチャー・更新案内の文面の確認・スイッチを入れるか）。 · from: another agent; Automation 12/8 の LINE アプリ切り替えの最終確認（12/7 17:00）
+- 2026-12-08 LINE自動配信（Notion https://app.notion.com/p/423dca8e61ac8114b141d37bc826aa25 ）の先生向けタスクは先生ごと（「清水先生｜…」「望月先生｜…」）。先生は自分のタスクの「直したい所」に書く。ジンベエは下書きを作ったら両方の先生のタスクの「下書きの場所」にリンクを足し、直すときは両方の「直したい所」をまとめて読み、入会3・6・9ヶ月の文面の Status を「最新」にするのは2人の直しを入れたあと（先生には頼まない）。 · from: another agent; GitHub mirpet-inc/tailor, mirpet-claude; Automation 12/8 12時の LINE 切り替えの準備（11:30）; Automation 12/8 の LINE アプリ切り替えの最終確認（12/7 17:00） <https://github.com/mirpet-inc/tailor/pull/449/checks>
+- 2026-12-08 中原さんの決まり（ルフィ経由・全アプリ共通）：アプリの画面に説明文は書かない（UI/UX を悪くする）。要るときはページの一番下のトグルか、近くの「？」マークのホバーで出す。今ある画面も触るときにこの形へ直す。作業役の spec に必ず書く。 · from: another agent; Automation 12/8 の LINE アプリ切り替えの最終確認（12/7 17:00）
+- 2026-12-08 新しいチャットでは最初に memory/handoff-2026-12-08.md を読む（今日 12:00 の切り替え・止まった写しの調べ・マージ待ち）。 · from: another agent; Automation 12/8 の LINE アプリ切り替えの最終確認（12/7 17:00）
 - 2026-12-07 中原さんの決め（ルフィ経由）：1) 作業役は基本 Sonnet（worker-start に --model claude-sonnet-5-5）。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5。2) ルフィから「ホームのチャットを新しくする」が来たら、引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と足してから、ホームのチャットで orca bot new-chat。 · from: another agent
 - 2026-12-07 作業場は1つ約 0.9GB。12/7 に Mac の空きが無くなり作業役が止まった。マージが済んだ自分の作業場はそのつど orca worktree rm で消す（中原さんの OK 済み）。 · from: another agent
 - 2026-12-07 中原さんの決まり（ルフィ経由・全ボット共通）：中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。 · from: another agent

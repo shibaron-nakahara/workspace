@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-08 中原さんの決め（全アプリ共通・ルフィ経由）：アプリの画面に説明文を書かない。どうしても要るときはページの一番下のトグルか、近くの「？」マークにホバーでポップアップ。今ある画面も触るときにこの形へ直す。作業役の spec に必ず書く · from: another agent; GitHub mirpet-inc/tailor, mirpet-claude <https://github.com/mirpet-inc/tailor/pull/425/checks>
 - 2026-12-07 中原さんの決め（ルフィ経由）：作業役は基本 worker-start に --model claude-sonnet-5-5。むずかしい直し（原因不明の不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5 · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由）：ルフィから「ホームのチャットを新しくする」と届いたら、引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する。ルフィへの見に来てね・マージ依頼（リンク付き）は続ける · from: another agent
 - 2026-12-07 中原さんの決め（全ボット共通・ルフィ経由）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く · from: another agent

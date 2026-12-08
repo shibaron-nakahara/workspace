@@ -1,16 +1,19 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-08 作業役が1つ終えるたびに、全部そろうのを待たずにその場で結果を返す（中原さん「毎回こちらから聞かないと LIVES の報告が来ない」・銀さん経由）。銀さんから来た頼みは銀さんにも返す · from: another agent
+- 2026-12-08 メールの下書きは株式会社の分も含めて全部、社団の Gmail（t.saito@lives.or.jp）に作り、差出人（社団 office@lives.or.jp／株式会社 office@lives-v.co.jp）もこちらで設定する。道具は lives-vet/workspace の tools/invoice/gmail_draft.py（LIVES 社団のアプリの許可）。orca gmail draft は差出人を選べない · from: another agent; Automation 社団パスキー承認の確認（12/7）
+- 2026-12-08 MGL学園への請求書は先月と同じ形：差出人 office@lives-v.co.jp、To mgl-kango@mgl.ac.jp、Cc kojima@mgl.ac.jp（中原さんの決め・12/7 の「小島さん宛・江ヶ﨑先生 CC」を置き換え） · from: another agent; Automation 社団パスキー承認の確認（12/7）
+- 2026-12-08 LIVES の請求書は送信予約もしない。中原さんが下書きを見て自分で送る。こちらは「見て送るだけ」の下書きまで（中原さんの決め） · from: another agent; Automation 社団パスキー承認の確認（12/7）
+- 2026-12-08 税理士グスク様への月次資料は Drive のフォルダで渡す。こちらはフォルダを作って中身をそろえるまで。アドレスあての共有もリンクの公開範囲の変更もしない（中原さんが LINE でリンクを渡す） · from: another agent; Automation 社団パスキー承認の確認（12/7）
 - 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（例 https://github.com/lives-vet/workspace/pull/2 ）を一緒に書く。リンクが無いと中原さんは何もできない（中原さんの強い指摘・全 Bot 共通、銀さん経由） · from: another agent; Automation 社団パスキー承認の確認（12/7）
 - 2026-12-07 作業役の様子を Orca の表示だけで判断して「確認待ちで止まっている」と伝えたら、中原さんの画面と合っていなかった（中原さんの指摘）。止まっていると言う前に、作業役に直接聞いて確かめる
-- 2026-12-07 MG学園への請求書（11月分から）は小島さん宛にし、江崎先生は CC に入れる（中原さんの決め）
 - 2026-12-07 十亀先生への書類はメールで送り、LIVES 側（中原さん）が引き受けて連絡する。払うのは12月末で、払ったあとに支払明細を出す（中原さんが木﨑先生と決めた）
 - 2026-12-06 中原さんは請求書・支払いで手を動かさない。押すのはメールの最後の「送信」だけ。差出人の切り替えも含め、その手前まで全部こちらで済ませる。目標は、LIVES 契約の別の Claude Code アカウントに切り替えても lives-vet/workspace を入れれば自動で動く形（中原さんの決め）
 - 2026-12-06 Google の許可（OAuth）は自社の Google Cloud のアプリだけで取る（中原さんの決め・全 Bot 共通）。LIVES 社団＝lives-automation（クライアント「Orca（中原のMac）LIVES社団」）、LIVES 株式会社＝lives-kk-automation。`orca google client export` の入口（12/6 は Ceed のもの）は使わない。分からなければ `orca google status --json` の accounts[].app.projectId で確かめる。許可の画面に他社のアプリ名が出たら止めて中原さんに知らせる。作業役の spec にも必ず書く · from: another agent
 - 2026-12-07 LIVES の経理は中原さんが手で回さず、できるだけ全部自動にする方針（中原さんの決め）。請求書の PDF は案A（Google Drive の許可を1回取り、写し・書き込み・PDF・保存までコマンドで）
 - 2026-12-07 税理士事務所グスク様とのやりとりは今は中原さんの LINE。メールアドレスを教えてもらい、メールで送る形（自動化できる形）にしたい（中原さんの希望）
 - 2026-12-06 請求書・支払明細・割り振りの表は Google スプレッドシートの型で作り、API で中身を入れて PDF にする。Excel は使用禁止（中原さんの決め）。Excel を外から動かすと1回ごとに許可が要り、中原さんの手が止まるため。作業役にも Excel・osascript を使わせない · from: another agent
-- 2026-12-06 メールの下書きは株式会社の分も含めて全部、社団のアカウント（`orca gmail draft --account t.saito@lives.or.jp`）で作る。API では差出人を選べないので、送る前に中原さんが差出人（株式会社LIVES-オフィス など）を切り替える（中原さんの決め） · from: another agent; Automation みずほ WEB 帳票と電話の確認（12/3 10時）
 - 2026-12-06 LIVES の Notion で新しいページを作ったら、プライベートページかワークスペースの一番上に置く。API の接続は中原さんがつなぎ直す（中原さんの決め）
 - 2026-12-06 GitHub の連携では、LIVES は lives-vet の中だけ見られるようにしたい（中原さんの希望）。PR は私が作り、中原さんは承認とマージだけにする
 - 2026-12-06 社団のみずほのユーザーIDは変えられないため、変えるのは諦めた（中原さんの判断）。明細のゴールは、AIS と同じように1か月分が1枚にまとまった形。定期作成を月次にするのとは別の話

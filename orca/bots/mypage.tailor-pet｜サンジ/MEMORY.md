@@ -1,6 +1,9 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-08 中原さんの頼み：マージできる PR を渡すときは、ほかに中原さんが確かめる・決めるもの（判断待ち・文面の OK・手で済ませること）も一緒に1回にまとめて渡す · from: another agent
+- 2026-12-08 中原さんの決め（ルフィ経由・全アプリ共通）：アプリの画面に説明文は書かない（UI/UX が悪くなるので NG）。要るときはページの一番下のトグルか、近くの「？」やリンクを押す・ホバーでポップアップに出す。今ある画面も触るときにこの形へ直す。作業役の spec に必ず書く · from: another agent
+- 2026-12-03 中原さんの決定（Square の月払いの切り替え）：急がず、1月分から自社の毎月20日の引き落としに変わる形で。世帯0000039の方は12月分を 12/12 に今までどおりいただき、1月分から20日へ。12月の残りを無しにはしない · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由・作業役のモデル）：worker-start には基本 --model claude-sonnet-5-5 を付ける。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5 · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由・長いチャット）：ルフィから「ホームのチャットを新しくする」が届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。ルフィへの「見に来てね」「マージ依頼」（リンク付き）は今までどおり · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由・全ボット共通・何度も指摘あり）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。番号だけは NG · from: another agent
@@ -22,7 +25,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-03 Google Chat の Webhook（フランキー経由）：URL は書き写さず 1Password から引く。保管庫『本部｜システム（会社の土台）』『本部｜システム開発』、タグ google-chat-webhook、名前 google-chat-webhook-<スペース>-<用途>。探す：op item list --tags google-chat-webhook、引く：op read。一覧は mirpet-inc/workspace の knowledge/chat_webhook_1password.md · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
 - 2026-12-03 中原さんの決め：私はマイページのアプリの担当（アプリごとに係を分ける）。マイページの改修の頼みは、どこから来ても「マイページ（会員・申込）の開発」のタスクに入れて直していく。将来、手が空けばカルテも任せる可能性あり · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
 - 2026-12-03 中原さんの決定（区分を下げるときの予防の精算）：案A。退会と同じ細則第4条の表の額で、メインのうちに無料で受けた分だけいただく（退会事務手数料なし・それ以上はいただかない）。マイページで下げる手続きのときにカードでいただく。規約の文言は 12/7 ごろのミーティングで相談 · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
-- 2026-12-03 中原さんの決定（Square の月払いの切り替え）：急がず、1月分から自社の毎月20日の引き落としに変わる形で。尾崎さまは12月分を 12/12 に今までどおりいただき、1月分から20日へ。12月の残りを無しにはしない · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
 - 2026-12-03 中原さんの決定（ダウングレードの細かいきまり・#364）：20日の請求のあとは翌々月から。世帯の1頭目のメインは下げられない。今の期間に無料の予防を受けたメインは今はマイページで下げられず病院へ（精算の計算ルールは別に決める）。Square の月払いのままの方は下げられない（その方たちは自社の月払いへ切り替えて案内する）。下げる予約中の子にはアップグレードを出さない · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
 - 2026-12-03 中原さんの頼み：マイページの PR はどんどんマージを進めたい。ただし tailor はコードオーナー（中原さんのアカウント Mirpet-nakahara / shibaron-nakahara）の承認が要り、私の gh（mirpet-claude）は自分の PR を承認できない。緑になったら中原さんに『Approve → Merge』を1行で頼む。本番の DB の変更が入るものはその旨を添える · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認
 - 2026-12-03 中原さんの決定（ダウングレード）：下げられるのは月払いの方（コア・メインなど）。下げると翌月からプランが変わる（その切り替えも作る）。払い済みの会費は返さない。年払いでまとめて払った方は下げられない。そのことを画面ではっきり伝える · from: another agent; Automation PR #285 の本番反映の確認; Automation PR #260 の本番反映の確認; Automation PR #286・#288 の本番反映の確認

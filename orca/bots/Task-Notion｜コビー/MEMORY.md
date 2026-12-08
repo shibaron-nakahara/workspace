@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-08 中原さんの希望：このボットたちの仕組みを、中原さんのパソコン以外でも同じように動かせるようにしたい。今後作る Mac mini でも使う予定。重い部分（パソコンの負担）はフランキーと協力して進める。
 - 2026-12-07 作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合、DB や仕組みにまたがる大きな直し、Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5（中原さんの決め）。 · from: another agent
 - 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。 · from: another agent
 - 2026-12-07 メモ（MEMORY.md）や知識の一覧は短くしない・情報を落とさない（中原さんの決め）。読みやすく並べ直すのはよい。 · from: another agent
