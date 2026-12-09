@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-09 中原さんの決め（コビー経由）：Notion のプロジェクト表で「lifeアプリ開発・改修」が親。子は「Tailor Edu 記録基盤」と「Tailor Edu 申込〜決済〜お客さまの記録の作り直し」。子のプロジェクトにタスクを作るときは、親の「lifeアプリ開発・改修」にもつなぐ。 · from: Automation #335 のマージ; another agent
 - 2026-12-07 中原さんの決め（ルフィ経由）：作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5。 · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由）：ルフィから「ホームのチャットを新しくする」が届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する。ルフィへの「見に来てね」「マージ依頼」の知らせ（リンク付き）は今までどおり続ける。 · from: another agent
 - 2026-12-07 中原さん（ルフィ経由・全ボット共通）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。番号だけは不可。 · from: another agent

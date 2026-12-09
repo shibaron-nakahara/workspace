@@ -1,8 +1,8 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-09 新しいチャットでは最初に memory/handoff-2026-12-09.md を読む（12/9 朝の作業の状態と再開の順番） · from: another agent
 - 2026-12-08 画面に説明文を書かない（全アプリ共通・中原さん）。要るときはページ最下部のトグルか「？」マーク＋ホバーのポップアップ。今ある画面も触るときに直す。ワーカーの spec に必ず書く（memory/ui-no-explanation-text.md） · from: another agent
-- 2026-12-08 新しいチャットでは最初に memory/handoff-2026-12-08.md を読む（12/8 朝の作業の状態と再開の順番） · from: another agent
 - 2026-12-07 「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く。リンクが無いと中原さんは何もできない（全ボット共通・中原さんの強い指摘・ルフィ経由） · from: another agent; GitHub mirpet-inc/mirpet-app, Mirpet-nakahara; Automation ヘルプの公開ページと AI チャットの画面に取りかかる（12/7・保留が解けていれば） <https://github.com/mirpet-inc/mirpet-app/pull/119>
 - 2026-12-07 作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったものだけ --model claude-opus-5-5（中原さんの決め・ルフィ経由） · from: another agent; GitHub mirpet-inc/mirpet-app, Mirpet-nakahara; Automation ヘルプの公開ページと AI チャットの画面に取りかかる（12/7・保留が解けていれば） <https://github.com/mirpet-inc/mirpet-app/pull/119>
 - 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足し、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み） · from: another agent; GitHub mirpet-inc/mirpet-app, Mirpet-nakahara; Automation ヘルプの公開ページと AI チャットの画面に取りかかる（12/7・保留が解けていれば） <https://github.com/mirpet-inc/mirpet-app/pull/119>

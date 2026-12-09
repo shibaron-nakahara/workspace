@@ -1,8 +1,12 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
-- 2026-12-08 中原さんの決め：会議・議事録・Plaud の管理はルフィからロビンへ。決まりは skills/meeting-minutes/SKILL.md（置き場：病院・ライフケア→DB｜Tailor資料／本部→ブルック／オンライン診療→ゾロ／個人事業→その秘書ボット／プライベート→どこにも書かない）。ふりかえりと次の会議の話は中原さんがロビンのチャットで直接する。Plaud の控えは plaud/handled.md · from: another agent
-- 2026-12-08 新しいチャットでは最初に memory/handoff-2026-12-08.md を読む（中原さんの確認待ちのマニュアル・確認の進め方の決め待ち・ほかの担当の知らせ待ち・作業役への頼みの書き方） · from: another agent
+- 2026-12-09 中原さんの決め（コビーから）：Tailor のプロジェクト表の「アプリ」欄はサブドメインのあるアプリ（karte・my・line・shift・kpi・life）だけ。本体のプロジェクトが親で、小さく分けたプロジェクトのタスクは本体のプロジェクト（シフトなら「shiftアプリ開発・改修」）にもつなぐ。「予約と往診の枠」は shiftアプリ開発・改修 の子。サブドメインの無い開発は「サブアプリ」欄（旧「開発（アプリ以外）」）で分ける · from: another agent; Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; Automation Plaud の録音を仕分けて議事録にする
+- 2026-12-09 中原さんの決め：ほかの先生・スタッフが手を動かすプロジェクト（獣医療マニュアル・研修プログラム2つ・現場の運用ルール）は、全体の秘書のルフィが持って進み具合を中原さんに伝える（担当ボットをルフィに変えた）。ロビンはマニュアルの文の直し・写真を頼まれたら受ける。全体ミーティングの運営はコビー、休日のタスクはブルックへ移した。シフト表の作り直しは計画→中原さんの OK→作る · from: another agent; Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; Automation Plaud の録音を仕分けて議事録にする
+- 2026-12-09 新しいチャットでは最初に memory/handoff-2026-12-09c.md を読む（マニュアルの新しい流れ・確認係の最初の回の確かめ・古い Needs you の片づけ・宿題） · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
+- 2026-12-09 中原さんの決め：マニュアルの Status は 作成中→確認待ち→最新（ほかに要更新・廃止。AI Check は消した）。作る担当と確認する担当を分ける：作る AI は確認待ちまで、別の AI の確認係（毎日16時の自動の処理）が本番で見えているか確かめて最新にする。人の確認は前提にしない。最新のページを直したら必ず確認待ちに戻す。知らせは毎日18時の「その日に最新になったもの」を「マニュアル」のスペースへ1通だけ · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
+- 2026-12-09 中原さんの決め：会議・議事録・Plaud の管理（自動の仕組みと見張りも）とプロジェクトの整理はコビーへ丸ごと移した。ロビンはマニュアルとシフトアプリに専念。会議の仕組みのコード（apps/meeting）の直しだけロビンが受ける · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
+- 2026-12-09 中原さんの方針：資料（議事録・レジュメ・企画書）は DB｜Tailor資料 1つにまとめ、関連プロジェクトの欄でつなぎ、プロジェクトのページには絞ったリンクドビューで見せる（サブページに置かない） · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
 - 2026-12-08 中原さんの決め：Mac mini はメモリ32GB を買う（24GB・48GB の比べは終わり）。本体は初期費用として扱い、ランニングコスト（Claude のプラン）は別の話なので比べに出さない
 - 2026-12-08 中原さんの決め：会員入会フォームはすでに Web 化しているので、プロジェクト名は「会員入会フォーム開発・改修」。LINE のアプリとカスタマーサービスにまたがるため、担当は要検討
 - 2026-12-08 中原さんの決め：カトレアとの提携は Partner Care として入れる
@@ -50,4 +54,3 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-04 中原さんの決め：BCS は9段階（5が標準）にそろえる。フード量の式は 理想体重＝体重÷(1＋0.1×(BCS−5))。マイページ・カルテ・ホームページで同じ式。式は診療マニュアルに載せる · from: another agent
 - 2026-12-04 オーダーメイド・犬用スーツは「Tailor Present 立ち上げ」で持つ（SHIBARON の商品開発にもつなげたい）。「解約を下げる対策」は単独のプロジェクトにしない方向 · from: another agent
 - 2026-12-06 中原さんの決め：Google の許可（OAuth）はみるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る。`orca google client export` の入口（最後に入れた1社のアプリ・12/6 は Ceed の「Orca Ceed」）をみるペットに使わない。確かめ方は `orca google status --json` の accounts[].app.projectId。許可の画面に別のアプリ名が出たらその場で止めて中原さんに知らせる。作業役の spec に必ず書く · from: another agent; GitHub mirpet-inc/tailor, Mirpet-nakahara; GitHub mirpet-inc/tailor, mirpet-claude; Automation 会員さまの声の Chat 設定が本番に入ったか; Automation 澤谷先生への文をルフィに上げる〆
-- 2026-12-07 新しいチャットへの引き継ぎ（動いている作業役・答え待ち・ほかの担当の知らせ待ち・作成中のマニュアル）。最初に中原さんとマージ待ちと業務を整理する → memory/handoff-2026-12-07.md · from: another agent

@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-09 LIVES の毎月の作業の一覧は、株式会社の Drive の Google スプレッドシート「作業チェックシート」（https://docs.google.com/spreadsheets/d/17YAgEo8qv_fdjO0ShHmczP4uF-oUANeQz8-vwAZr7Sg/edit 、タブ【新】2027年7・8月期）。期限・法人・担当の先生・請求先の宛先が並ぶ。中にパスワードの平文があるので引用しない · from: another agent; Automation 社団パスキー承認の確認（12/7）
 - 2026-12-08 作業役が1つ終えるたびに、全部そろうのを待たずにその場で結果を返す（中原さん「毎回こちらから聞かないと LIVES の報告が来ない」・銀さん経由）。銀さんから来た頼みは銀さんにも返す · from: another agent
 - 2026-12-08 メールの下書きは株式会社の分も含めて全部、社団の Gmail（t.saito@lives.or.jp）に作り、差出人（社団 office@lives.or.jp／株式会社 office@lives-v.co.jp）もこちらで設定する。道具は lives-vet/workspace の tools/invoice/gmail_draft.py（LIVES 社団のアプリの許可）。orca gmail draft は差出人を選べない · from: another agent; Automation 社団パスキー承認の確認（12/7）
 - 2026-12-08 MGL学園への請求書は先月と同じ形：差出人 office@lives-v.co.jp、To mgl-kango@mgl.ac.jp、Cc kojima@mgl.ac.jp（中原さんの決め・12/7 の「小島さん宛・江ヶ﨑先生 CC」を置き換え） · from: another agent; Automation 社団パスキー承認の確認（12/7）
@@ -20,7 +21,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-06 LIVES のメールはブラウザではなく API（`orca gmail search|read|draft --account t.saito@lives.or.jp` または `--account t.saito@lives-v.co.jp`）で扱う（中原さんの決め・AIS やみるペットと同じ形）。Drive・Sheets・Docs も同じ接続で使える · from: another agent; Automation みずほ WEB 帳票と電話の確認（12/3 10時）
 - 2026-12-04 lives-vet の PR は `GH_CONFIG_DIR=~/.config/gh-personal gh ...`（個人アカウント shibaron-nakahara）で自分で作る。push は github-personal の SSH。マージは中原さん · from: another agent
 - 2026-12-04 中原さんへの決めごとは1件ずつ、選択肢とおすすめをつけて出す。まとめは Notion の「決めることのページ」（題名→説明→おすすめ→回答を書く灰色の枠）。書かれた回答を読んで反映する · from: another agent
-- 2026-12-04 LIVES の請求書は作成をどんどん進めてよい。送信は中原さん（中原さんが明示したときだけ予約） · from: another agent
 - 2026-12-03 LIVES の決まりは GitHub lives-vet/workspace に PR で入れてためていく（中原さんがマージ）。将来 LIVES で Claude Code を契約したら、そこで自動で動かせるようにするため。LIVES から受けるアプリ開発は lives-vet の中に別のリポジトリを作って進める（中原さんの方針） · from: another agent; Automation みずほ WEB 帳票と電話の確認（12/3 10時）
 - 2026-12-03 LIVES の Notion の形（中原さんの決め）：ハブ「LIVES｜データベース」に元の DB（DB｜LIVESプロジェクト・タスク・資料・マニュアル・月次報告）を置き、毎日開くのはリンクドビューの画面（LIVES｜プロジェクト管理表・タスク管理表・資料管理表・LIVESマニュアル）。議事録は資料 DB の種類＝議事録で1つにまとめる。月次報告は先方向けの画面を別に作る予定
 - 2026-12-03 LIVES のみずほ WEB 帳票では、預金取引明細書が翌月14日ごろにしか出ない（AIS は1か月分ずつまとめて見える）。月ごとにまとめて見えるようにする変更はウェブではできないため、みずほに電話で頼む（中原さんの決め）

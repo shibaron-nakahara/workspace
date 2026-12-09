@@ -1,6 +1,8 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-09 クラウドの道具の方針：1Password と Google Workspace は登録中。Notion は当面無料のまま。会計は弥生ではなくマネーフォワード側を検討、勤怠・給与・経費精算・クラウド契約もまとめられるかを料金込みで比べる（中原さん） · from: another agent; Automation 明日の朝の始まりの一覧（AIS）; Automation 11月分請求書の送信を確かめる（12/7 9:30）
+- 2026-12-09 佐藤先生の残業・有休は、11月分と12月分までは今の毎月の記入シートで管理する。1月分以降は別の形で進める（中原さんの決め）
 - 2026-12-07 中原さんに「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/ais-vet/workspace/pull/<番号>）を一緒に書く。リンクが無いと中原さんは何もできない（中原さんの強い指摘・全ボット共通） · from: another agent; Automation 明日の朝の始まりの一覧（AIS）; Automation 11月分請求書の送信を確かめる（12/7 9:30）
 - 2026-12-07 LIVES×AIS の業務委託契約書は 12/1 付けで締結済み。契約書は新しい Google ドライブ（@ais-vet.co.jp）のフォルダに置いてある（中原さん）
 - 2026-12-06 Google の許可（OAuth）は AIS の Google Cloud のアプリ（ais-automation-516500）だけで取る。`orca google client export` の入口は最後に入れた他社のアプリになるので使わない。許可の画面に他社のアプリ名が出たらその場で止めて中原さんに知らせる。作業役の spec にも必ず書く（中原さんの決め・全 Bot 共通） · from: another agent

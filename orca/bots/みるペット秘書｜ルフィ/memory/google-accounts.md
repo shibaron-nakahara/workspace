@@ -5,3 +5,4 @@
 - 2026-12-02 各社の Google は会社のアドレスでつなぐ（大地さん）：AIS＝nakahara@ais-vet.co.jp、SHIBARON＝d.nakahara@shibaron.com、LIVES＝t.saito@lives.or.jp（一般社団法人）と t.saito@lives-v.co.jp（株式会社）、Ceed＝ceedboardgames@gmail.com（個人の Gmail。前に borad と書いていたのは打ち間違いと大地さん）、ケアカンパニーはまだアドレスなし。会社ごとにその会社の Google に入口と鍵を作る
 - 2026-12-02 ボットから orca google status を見ると、そのボットが使ってよいアカウントしか出ない。全部のつながりは中原さんのターミナルで見る（Ceed がつながっていないと読み違えた教訓）
 - 2026-12-03 Google Chat の Webhook は 1Password（タグ google-chat-webhook、名前 google-chat-webhook-<スペース>-<用途>）にそろえた。URL を書き写さず op item list --tags google-chat-webhook → op read で引く（フランキー） · from: another agent
+- 2026-12-03 Google Cloud の整理はフランキーが進めるが、フランキーのチャットからは中原さんに何も届いていなかった。報告はルフィがこのチャットでまとめて伝える（大地さん）

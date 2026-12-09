@@ -10,3 +10,5 @@
 - 2026-12-04 ハンコック＝Tailor 全体（主に Vet Care）の売り方・資料・デザイン・SNS・ブランド表記。lifecare｜ヤマト＝その中の Life Care（Edu・Salon の企画・マーケ・営業資料・トレーナー育成、Essentials、Sitter・Stay・Diet・プレゼントなど新サービスの立ち上げと売り方）。重ならないように（大地さん） · from: another agent
 - 2026-12-04 ゾロはまず「みるペットのアプリ開発」を大きく持ち、売上集計などはその中に入る。自社ヘルプ・お問い合わせは CS として別のプロジェクトでよい（大地さん）
 - 2026-12-04 EDUWARD Press 連載は浅沼先生の担当で、担当ボットは付けない（大地さん） · from: another agent
+- 2026-12-01 みるペット（オンライン診療）は、お問い合わせ対応と開発を1つのボットにまとめる（大地さん）。元の mirpet｜窓口 を online.mirpet｜ゾロ にする。ブルックは使わない
+- 2026-12-01 tailor の今のアプリ（karte・mypage・kpi・billing・line・meeting・shift など）はすべて VetCare 部門のもの（大地さん） · from: another agent

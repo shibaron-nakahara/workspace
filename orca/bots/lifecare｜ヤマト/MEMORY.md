@@ -2,6 +2,8 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
 
+- 2026-12-09 会員様向けプレゼントのハーフバースデー：中身はリード・チャーム・メッセージカード（リードを入れる）、予算は1年分で5,000円、フォトフレームは切り離す（中原さんの決め・12/8 小野さんとの話のとおり。コビー経由） · from: another agent
+
 - 2026-12-07 作業役（worker）は基本 --model claude-sonnet-5-5 で立てる。むずかしい直し（原因不明の不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ claude-opus-5-5（中原さんの決め、ルフィ経由） · from: another agent
 - 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み、ルフィ経由） · from: another agent
 

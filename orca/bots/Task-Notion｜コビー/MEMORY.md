@@ -1,6 +1,11 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-09 中原さんの決め：浅沼・澤谷・中原の会議は「運営部ミーティング」。病院の話が多くても議事録は本部の DB｜本部資料（ブルック）に置き、Tailor の資料の表には作らない。Tailor のプロジェクトの宿題はコビーが Tailor のタスクにする。1月からカレンダーの会議名も変わる。議事録は書くだけでなく、宿題をプロジェクトごとに分けて管理するところまでコビーが中心に進める。 · from: another agent
+- 2026-12-09 プロジェクトの決め（中原さん）：タスクが複数あるものがプロジェクト。タスクは2つのプロジェクトにつないでよい。「アプリ」＝サブドメイン（◯◯.tailor-pet.com）がついているものと定義（karte・my・line・shift・kpi・life の6つ）。プロジェクト表の「アプリ」欄はこの6つだけで、アプリの本体のプロジェクトを親にし、小さく分けた子のプロジェクトのタスクも全部本体につなぐ（本体の進捗率＝アプリ全体）。子：予約と往診→shift、LINE自動配信→line、在庫と発注→karte、Tailor Edu の2つ→life、アニコム→kpi。サブドメインの無い開発（決済ハブ・現場の案内ページ・会員入会フォーム・公式サイト・LP・性格診断サイト・提携先の営業管理）は「開発（アプリ以外）」欄で分け、Bot進捗状況の「アプリ以外の開発」の表に出す。研修とマニュアルは親子なしの4つ（研修プログラム作り｜獣医療部門・同｜Tailor部門・獣医療マニュアルの作成・整備・Tailorマニュアルの作成・整備と統括）。久我先生は4つ全部、望月先生は獣医療の2つの担当。 · from: another agent
+- 2026-12-09 会議・議事録・Plaud の管理とプロジェクトの整理は、ロビンからコビーに移った（中原さんの決め）。決まりは skills/meeting-minutes/SKILL.md、Plaud の控えは plaud/handled.md。議事録の自動の仕組みのコード（tailor の apps/meeting）の直しと本番の鍵はロビンに頼む。ロビンはマニュアルとシフトアプリに専念。 · from: another agent
+- 2026-12-09 資料の置き方（中原さん）：議事録・レジュメ・企画書は「DB｜Tailor資料」1つにまとめ、プロジェクトの下にサブページで置かない。「関連プロジェクト」でつなぎ、各プロジェクトのページには、そのプロジェクトの資料だけに絞った DB｜Tailor資料のリンクドビューを置く。 · from: another agent
+- 2026-12-09 新しいチャットでは最初に memory/handoff_2026-12-09.md を読む（残りの作業・答え待ち。新しいチャットではプロジェクトと Notion の中の整理も中原さんと一緒に進める）。 · from: another agent
 - 2026-12-08 中原さんの希望：このボットたちの仕組みを、中原さんのパソコン以外でも同じように動かせるようにしたい。今後作る Mac mini でも使う予定。重い部分（パソコンの負担）はフランキーと協力して進める。
 - 2026-12-07 作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合、DB や仕組みにまたがる大きな直し、Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5（中原さんの決め）。 · from: another agent
 - 2026-12-07 ルフィから「ホームのチャットを新しくする」と届いたら：今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。 · from: another agent
@@ -39,4 +44,3 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-04 中原さんの決め：中原さんの返事にもとづく作業を最後まで終えたら、ルフィに handoff で短く知らせる（何を終えたか／中原さんにまた見てほしいこと／マージ依頼と PR のリンク）。途中で中原さんの判断が要るものも同じようにルフィに上げる。ルフィが中原さんにコビーのチャットを見に来るよう伝える。 · from: another agent; Automation 毎朝の Notion のタスクの見回り
 - 2026-12-04 Chrome の Notion：Browser 3 は corp@ と info@（本部・mirpet）だけで clinic@（Tailor）は入っていない。Browser 1〜4 のどれでも Tailor は開けなかった（Browser 5 は未確認）。Tailor の画面の作業は中原さんに頼むか、clinic@ を入れてもらう。 · from: another agent
 - 2026-12-06 Google の許可（OAuth）は、みるペットの Google Cloud のアプリ（プロジェクト mirpet-manual-automation）だけで取る（中原さんの決め）。`orca google client export` の入口は最後に入れた別の会社のアプリ（12/6 時点は Ceed の「Orca Ceed」）になるので、みるペットには使わない。確かめるときは `orca google status --json` の accounts[].app.projectId。許可の画面に mirpet-manual-automation 以外のアプリ名が出たら止めて中原さんに知らせる。作業役を立てるときは spec にこの決めを書く。 · from: another agent; Automation 毎朝の Notion のタスクの見回り; Automation 12/4 Vet Care ミーティングのあとの Notion の片づけ
-- 2026-12-07 新しいチャットへ切り替えた。残りの作業と答え待ちは memory/handoff_2026-12-07.md（最初に読む）。

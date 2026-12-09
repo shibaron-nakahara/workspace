@@ -2,6 +2,7 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
 
+- 2026-12-09 中原さんの決め（コビー経由）：Tailor のプロジェクト表の「アプリ」欄はサブドメインのあるアプリ（karte・my・line・shift・kpi・life）だけ。ビビの受け持ち（現場の案内ページ・会員入会フォーム・公式サイト・LP・性格診断サイト）は「サブアプリ」欄（12/9 に「開発（アプリ以外）」から改名）。小さく分けたプロジェクトにタスクを作るときは、本体（親）のプロジェクトにもつなぐ。進み具合は Bot進捗状況 https://app.notion.com/p/42adca8e61ac81768fa2fe083b0792a8 。 · from: another agent; Automation 公式サイトの PR の流し直しの順番待ち; Automation 公式サイトの PR の流し直しの続き（#275 → #274）; Automation 公式サイトの PR の流し直しの続き（#274 の結果）; Automation PR #381 の作業役を起こす（GitHub の上限が戻ったあと）; Automation PR #381 の
 - 2026-12-07 中原さんの決め（ルフィ経由）：作業役は基本 Sonnet で立てる（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5。 · from: another agent
 - 2026-12-07 中原さんの決め（ルフィ経由）：ルフィから「ホームのチャットを新しくする」と届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼み）。 · from: another agent
 - 2026-12-07 中原さんの強い指摘（ルフィ経由・全ボット共通）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンク（https://github.com/mirpet-inc/tailor/pull/<番号>）を一緒に書く。リンクが無いと中原さんは何もできない。 · from: another agent; Automation 公式サイトの PR の流し直しの順番待ち; Automation 公式サイトの PR の流し直しの続き（#275 → #274）; Automation 公式サイトの PR の流し直しの続き（#274 の結果）; Automation PR #381 の作業役を起こす（GitHub の上限が戻ったあと）; Automation PR #381 の
