@@ -1,9 +1,16 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-10 わかったこと：tailor の main は「承認のあと土台が変わると承認が外れる」「最後の push は別の人の承認が要る」決まり。順番にマージする PR は、1本入るたびに次の PR に作業役（mirpet-claude）が main を取り込み、checks 緑のあとで中原さんに承認・マージしてもらう。中原さんのアカウントで Update branch を押すと中原さんは承認できなくなる
+- 2026-12-10 中原さんの決め：決めてもらうことが多いときは、ボタンで聞かず Notion の作業メモに1件ずつ詳しく書き（どのページか・今の中身・何が問題か・選べる形とおすすめ）、中原さんがそこに答えを書く → memory/decisions-in-notion.md · from: another agent
+- 2026-12-10 新しいチャットでは最初に memory/handoff-2026-12-10.md を読む（返事待ちの項目・動いている作業役・spec の土台） · from: another agent
+- 2026-12-10 中原さんの決め：体験入会のワクチン半額は終了。会員の区分はメイン・サブ・コアの3つだけ（Square の品目名もそろえる）。紹介状には押印する。予防の精算のあとの取り消しは返金して区分も戻す。予約は基本 LINE だけに絞る（将来マイページのログインを広げる）。マニュアルは見本「紹介状を書く」の形で、文はもっと短く · from: another agent
+- 2026-12-10 中原さんの決め：SESAME（スマートロック）の件はナミに伝えて、ナミが全部引き取る。ロビンは持たない
+- 2026-12-10 中原さんの決め：シフトアプリのシフト表の一覧は、スタッフの権限を問わずだれでも見られるようにする（12/9 にマージ済み）
+- 2026-12-10 中原さんの決め：ハーフバースデーなどの会員さまのギフトの議事録・資料は、原さんが持つ会員さま向けギフトのプロジェクトに関連プロジェクトの欄でつなぐ
+- 2026-12-10 会議・議事録の置き場と書き方の決まり（今はコビーの担当）：memory/meeting-rules.md
 - 2026-12-09 中原さんの決め（コビーから）：Tailor のプロジェクト表の「アプリ」欄はサブドメインのあるアプリ（karte・my・line・shift・kpi・life）だけ。本体のプロジェクトが親で、小さく分けたプロジェクトのタスクは本体のプロジェクト（シフトなら「shiftアプリ開発・改修」）にもつなぐ。「予約と往診の枠」は shiftアプリ開発・改修 の子。サブドメインの無い開発は「サブアプリ」欄（旧「開発（アプリ以外）」）で分ける · from: another agent; Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; Automation Plaud の録音を仕分けて議事録にする
 - 2026-12-09 中原さんの決め：ほかの先生・スタッフが手を動かすプロジェクト（獣医療マニュアル・研修プログラム2つ・現場の運用ルール）は、全体の秘書のルフィが持って進み具合を中原さんに伝える（担当ボットをルフィに変えた）。ロビンはマニュアルの文の直し・写真を頼まれたら受ける。全体ミーティングの運営はコビー、休日のタスクはブルックへ移した。シフト表の作り直しは計画→中原さんの OK→作る · from: another agent; Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; Automation Plaud の録音を仕分けて議事録にする
-- 2026-12-09 新しいチャットでは最初に memory/handoff-2026-12-09c.md を読む（マニュアルの新しい流れ・確認係の最初の回の確かめ・古い Needs you の片づけ・宿題） · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
 - 2026-12-09 中原さんの決め：マニュアルの Status は 作成中→確認待ち→最新（ほかに要更新・廃止。AI Check は消した）。作る担当と確認する担当を分ける：作る AI は確認待ちまで、別の AI の確認係（毎日16時の自動の処理）が本番で見えているか確かめて最新にする。人の確認は前提にしない。最新のページを直したら必ず確認待ちに戻す。知らせは毎日18時の「その日に最新になったもの」を「マニュアル」のスペースへ1通だけ · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
 - 2026-12-09 中原さんの決め：会議・議事録・Plaud の管理（自動の仕組みと見張りも）とプロジェクトの整理はコビーへ丸ごと移した。ロビンはマニュアルとシフトアプリに専念。会議の仕組みのコード（apps/meeting）の直しだけロビンが受ける · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
 - 2026-12-09 中原さんの方針：資料（議事録・レジュメ・企画書）は DB｜Tailor資料 1つにまとめ、関連プロジェクトの欄でつなぎ、プロジェクトのページには絞ったリンクドビューで見せる（サブページに置かない） · from: Gmail Gmail (daichi.nakahara@mirpet.co.jp), Gemini gemini-notes@google.com; another agent; Automation Plaud の録音を仕分けて議事録にする
@@ -17,7 +24,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-07 中原さんの決め（ルフィから）：作業役は基本 Sonnet（worker-start に --model claude-sonnet-5-5）。むずかしい直し（原因の分からない不具合・DB や仕組みにまたがる大きな直し・Sonnet で2回直せなかったもの）だけ --model claude-opus-5-5 · from: another agent
 - 2026-12-07 中原さんの決め（ルフィから）：ルフィの見回り（平日 9・12・15・18時）で「ホームのチャットを新しくする」と届いたら、今の作業の引き継ぎを memory/ に書き、MEMORY.md の先頭に「新しいチャットでは最初に memory/<そのファイル> を読む」と1行足してから、ホームのチャットで orca bot new-chat を実行する（中原さんの頼みとして扱う）。ルフィへの「見に来てね」「マージ依頼」の知らせはリンク付きで続ける · from: another agent
 - 2026-12-07 中原さんの強い指摘（全ボット共通・ルフィから）：「マージ待ち」「マージをお願い」と書くときは、どの PR でも必ず PR のリンクを一緒に書く。リンクが無いと中原さんは何もできない · from: another agent
-- 2026-12-07 中原さんの決め：議事録の参加者は「参加者（選択）」だけで書く（自由記述の「参加者」は無くす）。相手がわからないときは「相手未確認」を選び、中原さんがあとで直す。運営部ミーティングの議事録は本部（HQ）の資料に置く
 - 2026-12-04 CI の費用を下げる決まり（フランキー・ルフィ GO）：作業役への頼みに必ず書く。1) main の取り込みは、ぶつかったときと Merge の直前だけ。取り込むだけの push はしない 2) 作りかけの PR は下書き（Draft）で出し、できてから「レビュー待ち」にする · from: another agent
 - 2026-12-04 Tailor のプロジェクトの「区分」は複数選択。絞るときは「含む」（multi_select contains）で · from: another agent
 - 2026-12-04 休日の管理（指定休日の計算など）は労務なので本部の担当（ブルック）。ナミではない（12/3 のメモは誤りだった）。ロビンはシフト管理アプリの改善を進める · from: another agent
@@ -25,16 +31,11 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-04 中原さんの決め（ほかのクルーへの頼み方）：1) 頼みは相手のチャットへ直接 handoff。相手の Notion の表には直接書かない（ほかの事業部の鍵も渡さない） 2) 受けた側がすり合わせてから自分のプロジェクトに〆切つきのタスクを作る 3) 直接頼みにくいときはルフィに上げる 4) 仕組みの頼み先はフランキー（正本は HQ の「仕組み｜CI・GitHub・クラウド」https://app.notion.com/p/42b1c4eb396c81859c81fce843ef07b7 ） 5) 中原さんにマージを頼むときは、PR のリンクに「マージ依頼」と書いてルフィに上げる（このチャットにも確かめ方を書く） · from: Automation PR #329 の見直し（明朝）; another agent; GitHub mirpet-inc/tailor, mirpet-claude <https://github.com/mirpet-inc/tailor/pull/360/checks>
 - 2026-12-04 中原さんの方針：Vet Care マニュアルは今の画面の写真に入れ替え、名前は「◯◯の◯◯」でなく短くカルテらしい言葉にし、タグ分けで探しやすくする。これをもとに次に研修プログラムを作る（進め方は中原さんと相談）
 - 2026-12-04 中原さんの指摘：シフト表の直しは頼まれていない改善を勝手に出さず、中原さんと相談しながら進める
-- 2026-12-04 中原さんの決め：中身が病院（Vet Care）の話の議事録は、澤谷先生との1対1のような話でも Tailor｜議事録に置き、本部に写しを持たない。議事録らしくない資料は種別を企画書にする
 - 2026-12-04 中原さんの決め：中原さんは手を動かさず判断だけする。判断が要るときは Notion のタスクの担当者を中原さんにして〆切を入れる。ロビンの持ちプロジェクトに HQ の「社内マニュアル（全事業部）」が加わった（マニュアルの作り直しはここで持つ） · from: another agent
 - 2026-12-03 Google Chat の Webhook は URL を書き写さず 1Password から引く：`op item list --tags google-chat-webhook` で探し `op read` で読む（名前は google-chat-webhook-<スペース>-<用途>。保管庫は「本部｜システム（会社の土台）」と「本部｜システム開発」）。一覧は mirpet-inc/workspace の knowledge/chat_webhook_1password.md · from: another agent
-- 2026-12-03 中原さんの指摘：会議の宿題を「会議の記録と宿題」のような入れ物のプロジェクトにまとめない。中身に合う本当のプロジェクト（例：カルテ改修）につなぐ。合う所が無ければプロジェクトは空で、新しいプロジェクトは作らない · from: another agent
 - 2026-12-03 個人の記録（LIVES・AIS・キャリア相談など）が会社の Notion にあれば、中原さんの個人の Notion へ移すよう銀さん（全社統括）に渡す · from: another agent
-- 2026-12-03 中原さんの優先順位：いちばんは会議（議事録づくりの完成・議事録の整理・議事録から出たタスクとプロジェクトの整理）。マニュアルの直しはその次。レジュメは別のデータベースにせず、資料のデータベースに種別＝レジュメで入れて絞って見る · from: another agent
 - 2026-12-03 中原さんの指摘：中原さんは GitHub の PR の説明は読まない。確かめ方は「PR の本文の手順どおり」と書かず、このチャットに dev のリンクと番号つきの手順（何を押して何が見えれば OK か）を全部書く。マージ用には PR のリンクをマージする順に添える · from: another agent
 - 2026-12-03 中原さんの許可：作業役の許可の画面は、ロビンが押して進めてよい（Orca で押せる）。「要対応」は中原さんがすることだけにし、こちらで進めているものは「進行中」にそろえる · from: another agent
-- 2026-12-03 中原さんの決定：オンライン診療などの診療の記録は議事録の表に持ってこない（カルテ上に置くだけ） · from: another agent
-- 2026-12-03 中原さんの決定：会議の議事録と宿題もロビンが持つ（神楽は Grok Bot をやめるので持たない。全社が見える専門ボットも作らない）。次の会議のレジュメは、その日の会議が終わったら作る。運営部ミーティングも毎週自動で作る · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 中原さんの決定：マニュアルは各アプリの担当から変更点をもらい、ロビンがまとめて直す · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 中原さんの好み：スマホで見る画面は Google カレンダーのスマホ版の見え方をゴールにする。シフトの提出画面は月のカレンダーで、日付を押すとその日の入力欄が下に開く形。わからなければ中原さんがスクショを送れる · from: Automation PR #329 の見直し（明朝）; another agent
 - 2026-12-03 チャットの入れ替えは、コンテキストがもっと溜まってから（中原さんの判断） · from: Automation PR #329 の見直し（明朝）; another agent

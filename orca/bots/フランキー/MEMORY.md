@@ -2,7 +2,8 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md. 12/7 までの全文（言い回しそのまま）は memory/memory-full-2026-12-07.md。 · from: another agent
 
-- 2026-12-09 新しいチャットでは最初に memory/handoff-2026-12-09-pm.md（GMO の切り替え・PR の残り・中原さんの答え待ち）を読む。前の引き継ぎ memory/handoff-2026-12-09.md・memory/handoff-2026-12-09-home.md（バックアップ・E2E・ボットの分け直し）も要るときに読む
+- 2026-12-10 マージ依頼は、前の準備（道具の導入・設定）が全部済んでから出す。前提を質問の中に埋めない（中原さんが判断できないまま入れてしまった・自分で作業しないで済む形を希望） · from: Automation 受け口のタスクを進める（平日 9:00）; another agent
+- 2026-12-10 新しいチャットでは最初に memory/handoff-2026-12-10.md を読む（動いている作業役・中原さんの答え待ち5つ）。前の引き継ぎ memory/handoff-2026-12-09-pm.md なども要るときに読む · from: another agent
 - 2026-12-08 同じファイルを触る PR を続けて入れると、あとの PR の承認が「基準が変わった」で外れ、承認し直しても通らないことがある。main を1回取り込んで承認し直してもらうと通る（tailor #281） · from: Automation 受け口のタスクを進める（平日 9:00）; another agent
 - 2026-12-07 Claude の決まり（~/.claude）とボットのメモ（~/.orca/bots）の保存の仕組みは ~/dev/claude-bots-backup（backup.sh・毎晩2:30 の自動保存・restore.sh で新しいパソコンへ戻す）。写さないのは飼い主さまなどお客さまのお名前だけ。LIVES・AIS につながる取引先の病院・先生・事務所の名前は残してよい（中原さんの決め・銀さん経由）。点検は病院・事務所・先生などがつく名前を通す形に直した · from: another agent
 - 2026-12-07 チャットを軽く保つ：ホームは頼む・まとめる・渡すだけ。調べもの・作業は作業役へ。ボットの返事は1つずつ動かず、まとめて確かめる。長くなったらルフィの合図で引き継ぎを memory/ に書き、先頭に「最初に読む」を足して orca bot new-chat（中原さんの頼み） · from: another agent
@@ -31,3 +32,6 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md. 12/7 ま�
 - 2026-12-01 PR の渡し方：作業役が E2E を含む checks 緑まで持つ → ウソップを通さず、PR のリンク・dev で開く場所・押して見えれば OK な手順（番号つき）を中原さんに → 中原さんが確かめてマージ。マージ・本番反映・外への送信は中原さん：memory/pr-handoff-rule.md · from: another agent
 
 - 2026-12-09 チャットが軽くならないと再度の指摘（新しいチャットで早くも4分の1）。ホームでは PR の一覧・CI の記録・作業役の中身を自分で読まず、まとめも作業役に頼む。作業役への spec はファイルを渡すだけにする
+
+- 2026-12-10 中原さんの番のものはチャットに並べず、Notion のフランキーのプロジェクトのタスク（判断の軸・おすすめつき）にして、優先順に1件ずつ Notion リンクで渡す。準備が要る PR は準備が済んでから依頼：memory/feedback-notion-as-owner-queue.md · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+- 2026-12-10 本部（HQ）の Notion は Claude の Notion コネクタ（Tailor WS）では開けない。キーチェーンの notion-hq-ws-token で API から読み書きできる。中原さんの確認待ちは『仕組み｜CI・GitHub・クラウド』の上の表「中原さんの確認待ち（優先順）」（欄「確認の優先順」）に並べる · from: another agent; Automation 受け口のタスクを進める（平日 9:00）

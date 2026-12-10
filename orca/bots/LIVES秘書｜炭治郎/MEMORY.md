@@ -1,6 +1,8 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-10 木﨑先生関係の請求書は3病院ではなく全6病院分を出す（中原さんの指摘）
+- 2026-12-10 中原さんのダウンロードフォルダ（LIVES フォルダを含む）にある書類は、法人ごとの共有ドライブに入れ終えたものなら削除してよい（中原さんの決め）
 - 2026-12-09 LIVES の毎月の作業の一覧は、株式会社の Drive の Google スプレッドシート「作業チェックシート」（https://docs.google.com/spreadsheets/d/17YAgEo8qv_fdjO0ShHmczP4uF-oUANeQz8-vwAZr7Sg/edit 、タブ【新】2027年7・8月期）。期限・法人・担当の先生・請求先の宛先が並ぶ。中にパスワードの平文があるので引用しない · from: another agent; Automation 社団パスキー承認の確認（12/7）
 - 2026-12-08 作業役が1つ終えるたびに、全部そろうのを待たずにその場で結果を返す（中原さん「毎回こちらから聞かないと LIVES の報告が来ない」・銀さん経由）。銀さんから来た頼みは銀さんにも返す · from: another agent
 - 2026-12-08 メールの下書きは株式会社の分も含めて全部、社団の Gmail（t.saito@lives.or.jp）に作り、差出人（社団 office@lives.or.jp／株式会社 office@lives-v.co.jp）もこちらで設定する。道具は lives-vet/workspace の tools/invoice/gmail_draft.py（LIVES 社団のアプリの許可）。orca gmail draft は差出人を選べない · from: another agent; Automation 社団パスキー承認の確認（12/7）
@@ -35,3 +37,7 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md.
 - 2026-12-02 Claude in Chrome は最初に select_browser で deviceId を選ぶ。社団（t.saito@lives.or.jp）は 38c545d3-190a-4522-bb3b-1e9188cd9cb8、株式会社（t.saito@lives-v.co.jp）は 7232305d-c4de-44d3-ac12-2732a45c64aa。Browser 番号はつなぐ順で変わるので名前で選ばない（中原さんの決め） · from: another agent
 - 2026-12-02 スパイラルの月額は株式会社LIVESのみずほから毎月「ご指定日」の振込で払う（自動引落ではない）。月末払いの一覧は旧作業チェックシートの【新】タブ
 - 2026-12-02 どうぶつ病院京都の請求書は毎月最終月曜にその月の分を送る（invoice@cuare-animal.com、CC 佐藤先生 satoma0807@gmail.com（過去の請求メールで飯塚さんが使っていたもの）、office@lives-v.co.jp から）
+- 2026-12-10 株式会社LIVES の江ヶ﨑先生の報酬は源泉 10.21% を引いて振り込む（例 10月 83,930円→振込 75,361円・源泉 8,569円、11月 65,945円→59,212円・源泉 6,733円）。源泉は翌月10日までに納める。10月分の 8,569円は中原さんの個人口座から立て替えて納付済み（LIVES の口座からは引かれていない） · from: another agent; Automation 社団パスキー承認の確認（12/7）; Automation 11月分の請求書7通を送る（12/10 8時）
+- 2026-12-10 カード末尾 2347 は中原さんの個人カード。これで払った LIVES の費用（例 1Password）は中原さんの立替精算に入れる（中原さんの決め） · from: another agent; Automation 社団パスキー承認の確認（12/7）; Automation 11月分の請求書7通を送る（12/10 8時）
+- 2026-12-10 先生方の立替の領収書は、人ごと・月ごとに立替精算書にまとめ、給与・報酬の支払いに足して返す形にする。精算書づくりはこちらの仕事（中原さんの決め） · from: another agent; Automation 社団パスキー承認の確認（12/7）; Automation 11月分の請求書7通を送る（12/10 8時）
+- 2026-12-10 決算月は株式会社LIVES が7月、一般社団法人LIVES が8月（Drive のフォルダ名から） · from: another agent; Automation 社団パスキー承認の確認（12/7）; Automation 11月分の請求書7通を送る（12/10 8時）
