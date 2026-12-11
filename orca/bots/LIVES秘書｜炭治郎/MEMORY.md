@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-11 源泉所得税は今後、中原さんの個人口座ではなく LIVES の口座から払う形にする。個人口座で払うと払ったかどうかが追えなくなるため（中原さんの希望）
 - 2026-12-10 木﨑先生関係の請求書は3病院ではなく全6病院分を出す（中原さんの指摘）
 - 2026-12-10 中原さんのダウンロードフォルダ（LIVES フォルダを含む）にある書類は、法人ごとの共有ドライブに入れ終えたものなら削除してよい（中原さんの決め）
 - 2026-12-09 LIVES の毎月の作業の一覧は、株式会社の Drive の Google スプレッドシート「作業チェックシート」（https://docs.google.com/spreadsheets/d/17YAgEo8qv_fdjO0ShHmczP4uF-oUANeQz8-vwAZr7Sg/edit 、タブ【新】2027年7・8月期）。期限・法人・担当の先生・請求先の宛先が並ぶ。中にパスワードの平文があるので引用しない · from: another agent; Automation 社団パスキー承認の確認（12/7）

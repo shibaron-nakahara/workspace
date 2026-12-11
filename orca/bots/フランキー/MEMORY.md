@@ -2,6 +2,11 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md. 12/7 までの全文（言い回しそのまま）は memory/memory-full-2026-12-07.md。 · from: another agent
 
+- 2026-12-11 ボットの gh（mirpet-claude の鍵）では gh pr checks は 403（Checks は fine-grained の鍵に無い）。PR の点検は gh run list -R <repo> --branch <枝> と gh run view <id> --json jobs で読む。作業役の spec にも書く · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+- 2026-12-11 中原さんから Claude in Chrome を使ってよいと言われた（画面の作業はブラウザでオレが進めてよい。許可を求める画面・鍵の値はこれまでどおり止まって聞く） · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+- 2026-12-11 中原さんの画面の作業は、聞かずに Claude in Chrome で作業役がどんどん進める（「一つずつ私が作業するのは面倒」）。中原さんに頼むのは、パスワード・2段階認証・最後の許可の画面とマージだけ。鍵の値は読み書きしない · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+- 2026-12-11 本部の Notion のプロジェクトのページは全部『【型】プロジェクトのページ』の形（既定のテンプレート「プロジェクト」もこの型）。一番上の表は「確認待ち（優先順）」・欄は「確認済み」で、名前に「中原さんの」は付けない。確認済みのタスクは担当のボットが完了にする（中原さんの決め） · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+- 2026-12-11 新しいチャットでは最初に memory/handoff-2026-12-11.md を読む（中原さんの返事待ち3つ・動いている仕事） · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
 - 2026-12-10 マージ依頼は、前の準備（道具の導入・設定）が全部済んでから出す。前提を質問の中に埋めない（中原さんが判断できないまま入れてしまった・自分で作業しないで済む形を希望） · from: Automation 受け口のタスクを進める（平日 9:00）; another agent
 - 2026-12-10 新しいチャットでは最初に memory/handoff-2026-12-10.md を読む（動いている作業役・中原さんの答え待ち5つ）。前の引き継ぎ memory/handoff-2026-12-09-pm.md なども要るときに読む · from: another agent
 - 2026-12-08 同じファイルを触る PR を続けて入れると、あとの PR の承認が「基準が変わった」で外れ、承認し直しても通らないことがある。main を1回取り込んで承認し直してもらうと通る（tailor #281） · from: Automation 受け口のタスクを進める（平日 9:00）; another agent
@@ -35,3 +40,7 @@ One line per fact, newest first. Longer notes go in memory/<topic>.md. 12/7 ま�
 
 - 2026-12-10 中原さんの番のものはチャットに並べず、Notion のフランキーのプロジェクトのタスク（判断の軸・おすすめつき）にして、優先順に1件ずつ Notion リンクで渡す。準備が要る PR は準備が済んでから依頼：memory/feedback-notion-as-owner-queue.md · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
 - 2026-12-10 本部（HQ）の Notion は Claude の Notion コネクタ（Tailor WS）では開けない。キーチェーンの notion-hq-ws-token で API から読み書きできる。中原さんの確認待ちは『仕組み｜CI・GitHub・クラウド』の上の表「中原さんの確認待ち（優先順）」（欄「確認の優先順」）に並べる · from: another agent; Automation 受け口のタスクを進める（平日 9:00）
+
+- 2026-12-11 文書だけの PR は担当が緑を確かめて自分でマージしてよい（コード・設定・本番データは中原さん）。知識は入口を短い索引にして話ごとに分ける：memory/feedback-doc-pr-self-merge.md · from: Automation CI のむだの見張り（平日 10・13・16時）; another agent; Automation 受け口のタスクを進める（平日 9:00）
+
+- 2026-12-11 Notion の埋め込みのデータベースは、タイトルを非表示・ビューの表示タイプは「テキストのみ」が絶対の決まり（~/.claude/CLAUDE.md の Notion の決まり 9 に書いた）。プロジェクトの型は「確認待ち→ゴール→今の状態→タスク→進め方・決まり→リンク→これまでの経緯（中原さんの形）」。受け口・関わる人は要らない · from: Automation 受け口のタスクを進める（平日 9:00）; another agent

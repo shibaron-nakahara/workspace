@@ -1,6 +1,8 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-11 中原さんの決め（ルフィ経由）：文書だけの PR（AGENTS.md・CLAUDE.md・docs・knowledge など）は出した担当が checks の緑を確かめて自分でマージしてよい。コード・本番のデータ・設定に触れる PR は中原さんがマージ。知識は入口を短い索引にし、中身は話ごとのファイル、同じことは2か所に書かずリンク、古い決めは消す。 · from: another agent; Automation 紹介手数料の返金・退会の扱い（12/7 会議のあと）; Automation 年末調整の締切（12/10）の見直し
+- 2026-12-11 中原さんの方針（申請書・就業規則）：本部の共有ドライブの申請書・就業規則のフォルダをまとめる。原本は従業員に見えない今の場所に置いたままにする。そこから書き出した PDF は、従業員がいつでも見られる場所に置く。スタッフの申請は Google フォーム（チェック式）で受けたい。フォームごとにスプレッドシートを作り、集計と正式な書類（PDF）の様式をそろえる。できれば GAS で、申請が来たら PDF にして保存し、通知まで自動にしたい。
 - 2026-12-10 新しいチャットでは最初に memory/handoff-2026-12-10.md を読む。 · from: another agent; Automation 紹介手数料の返金・退会の扱い（12/7 会議のあと）; Automation 年末調整の締切（12/10）の見直し
 - 2026-12-10 MF（年末調整など）は Chrome の Browser 3（mirpet）で開ける。MF ID の選択画面で corp@mirpet.co.jp を選ぶと会社の管理者で入れる。Browser 1 はログイン前。パスワードは入れない。 · from: another agent; Automation 紹介手数料の返金・退会の扱い（12/7 会議のあと）; Automation 年末調整の締切（12/10）の見直し
 - 2026-12-10 中原さんの決め（振替勤務）：振替になった時点で、当社のシフト表を変更し、Money Forward の勤怠も同じように直す。

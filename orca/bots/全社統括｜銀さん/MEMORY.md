@@ -1,6 +1,7 @@
 # Memory
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
+- 2026-12-11 メールの見張りでは「送った」と書く前に in:sent で確かめる。下書きの文面に「昨日お送りした」とあっても未送信のことがある（AIS の社労士・グスク宛て） · from: Automation 全社のメールの見張り（平日 18・20・22時）; another agent; Automation 全社のタスクの見回り（8:30・18:30）; Automation 全社のメールの見張り（9・13・17・21時）; Automation 炭治郎・五条の返事の確認（12/8 15時）
 - 2026-12-10 5社の Notion タスク DB は自社の鍵で読める。ID と鍵の名前は memory/notion-task-db.md（タスクの見回りで使う） · from: Automation 全社のタスクの見回り（毎朝 6:45・7時までに）
 - 2026-12-09 メールの下書きは、古いものを消して1通にし、中原さんが最終確認して送るだけの状態にしておく（MGL の件・中原さん）
 - 2026-12-09 3週間以上置かれたままの下書き（Vetpeer への動画提出など）は、仕事として管理できていない印。プロジェクトとタスクにして管理する（中原さん）

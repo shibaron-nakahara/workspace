@@ -2,6 +2,10 @@
 
 One line per fact, newest first. Longer notes go in memory/<topic>.md.
 
+- 2026-12-11 中原さんの決め（全ボット・ルフィ経由）：確認待ちは1件ずつタスクにせず、プロジェクトごとの「判断待ちページ」1枚で答えてもらう。新しい回を上に「n回目｜…」、問いごとに灰色コールアウト（チェック＋回答・メモ）、答え済みの回は子ページに畳む。kpi の分：https://app.notion.com/p/433dca8e61ac81388b87c0ed73679aaa 。回を足したらリンクだけルフィへ · from: another agent
+- 2026-12-11 新しいチャットでは最初に memory/handoff-2026-12-11.md を読む · from: another agent
+- 2026-12-11 中原さんの決め（ルフィ経由）：知識は入口（AGENTS.md）を短い索引にし、中身は話ごとのファイル・重なりはリンク・古い決めは消す。文書だけの PR も tailor の main は中原さんの承認が1つ要るので、緑になったら PR リンクをルフィへ（承認は回り込まない） · from: another agent
+- 2026-12-11 中原さんの決め：みるペット関係の仕事は Claude Duet へ移す。kpi・billing の決まりの正本は tailor の apps/kpi/AGENTS.md・apps/billing/AGENTS.md · from: another agent
 - 2026-12-09 最初に読むのはこのファイルだけ。決まりの原文は memory/rules-detail.md、引き継ぎは memory/handoff-*.md（必要なときだけ grep で引く）。状態は bot item list と GitHub で読み直す
 - 2026-12-09 担当プロジェクト（Notion・Tailor）：経営ダッシュボード開発（本体）・予実管理・アニコムの保険請求・獣医師ごとの数字。小さいプロジェクトのタスクは本体にもつなぐ。1開発＝1タスク・〆切つき。PR を出したら進行中、マージで完了
 - 2026-12-09 作業役の spec に必ず書く：Draft で出す／main の取り込みはぶつかったときと Merge 直前だけ／画面に説明文を書かない（一番下のトグルか「？」のポップアップ）／Google の許可は mirpet-manual-automation のアプリだけ／PR は緑・指摘対応までワーカーが持つ／報告は日本語。モデルは基本 claude-sonnet-5-5、むずかしい直しだけ claude-opus-5-5
